@@ -1084,6 +1084,35 @@
   ]
 ]
 
+#let ledfig(path, cap, rot: false) = figure(
+  box(height: 6.2cm, if rot { rotate(-90deg, reflow: true, image(path, width: 6.2cm)) } else { image(path, height: 6.2cm) }),
+  caption: cap)
+#let ledhead = tiny[Scenario 5. Carry-in fixed at 0 (`LED13`, `LED14` off). `LED12` = `cout1`, `LED11`–`LED8` = `sum1`, `LED4` = `cout0`, `LED3`–`LED0` = `sum0`; `LED15` on = mode 1. Result written as {`cout1`, `sum1`, `sum0`}.]
+
+== LED spot checks: SIMD mode 0
+
+#slide[
+  #ledhead
+  #grid(
+    columns: (1fr, 1fr, 1fr), column-gutter: 8pt,
+    ledfig("figs/LED1.jpeg", [`0x0F + 0x01` = `0x010` (`LED8`, `LED4`): the low carry enters the upper half], rot: true),
+    ledfig("figs/LED3.jpeg", [`0xFF + 0x01` = `0x100` (`LED12`, `LED4`): the carry crosses all 8 bits]),
+    ledfig("figs/LED5.jpeg", [`0x88 + 0x88` = `0x110` (`LED12`, `LED8`, `LED4`)]),
+  )
+]
+
+== LED spot checks: SIMD mode 1
+
+#slide[
+  #ledhead
+  #grid(
+    columns: (1fr, 1fr, 1fr), column-gutter: 8pt,
+    ledfig("figs/LED2.jpeg", [`0x0F + 0x01` → `0x000` (`LED15`, `LED4`): `cout0` = 1 but the upper half stays 0]),
+    ledfig("figs/LED4.jpeg", [`0xFF + 0x01` → `0x0F0` (`LED15`, `LED11`–`LED8`, `LED4`): upper half $F + 0 = F$]),
+    ledfig("figs/LED6.jpeg", [`0x88 + 0x88` → `0x100` (`LED15`, `LED12`, `LED4`): upper $8 + 8$ carries out by itself]),
+  )
+]
+
 == Oscilloscope results: Part I CLA and Part II mode 0
 
 #slide(composer: (1fr, 1fr))[
@@ -1098,6 +1127,8 @@
   #scope("figs/image_3.jpeg", [Scenario 3, SIMD mode 1, same inputs: $S_7$ stays high, the carry is blocked. The scope triggers on the flat CH1, so it free-runs and `cin` shows as a band])
 ][
   #scope("figs/image_4.jpeg", [Scenario 4, mode 0, zoomed: `cin` falls, $S_7$ rises 20.0 ns later (cursors, ΔX = +20.000 ns) = two 10 ns clock periods (input and output registers)])
+  #v(0.2em)
+  #tiny[The scope sees the *register latency*, not the adder's own delay: the adder sits between flip-flops, so its outputs only move on clock edges. Its logic delay is in the timing report: the slowest register-to-register path takes about 10 ns − 5.4 ns slack ≈ 4.6 ns.]
 ]
 
 // ================================================================ 6
