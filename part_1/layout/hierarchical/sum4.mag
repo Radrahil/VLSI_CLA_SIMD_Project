@@ -1,0 +1,114 @@
+magic
+tech scmos
+timestamp 1795890559
+<< checkpaint >>
+rect -67 108 597 215
+rect -67 -22 666 108
+rect 22 -31 666 -22
+rect 22 -40 653 -31
+rect 22 -49 640 -40
+rect 22 -58 627 -49
+rect 22 -67 614 -58
+<< metal1 >>
+rect 0 147 530 148
+rect 0 142 482 147
+rect 487 142 530 147
+rect 59 139 69 142
+rect 193 139 203 142
+rect 327 139 337 142
+rect 461 139 471 142
+rect 0 50 530 51
+rect 0 45 516 50
+rect 521 45 530 50
+<< metal2 >>
+rect 530 36 599 41
+rect 521 27 586 32
+rect 128 18 171 23
+rect 262 18 305 23
+rect 396 18 439 23
+rect 510 18 573 23
+rect 108 9 158 14
+rect 242 9 292 14
+rect 376 9 426 14
+rect 496 9 560 14
+rect 94 0 145 5
+rect 228 0 279 5
+rect 362 0 413 5
+rect 487 0 547 5
+<< m3contact >>
+rect 103 89 108 94
+rect 237 89 242 94
+rect 371 89 376 94
+rect 505 89 510 94
+rect 89 80 94 85
+rect 223 80 228 85
+rect 357 80 362 85
+rect 491 80 496 85
+rect 123 71 128 76
+rect 257 71 262 76
+rect 391 71 396 76
+rect 525 71 530 76
+rect 525 36 530 41
+rect 516 27 521 32
+rect 123 18 128 23
+rect 257 18 262 23
+rect 391 18 396 23
+rect 505 18 510 23
+rect 103 9 108 14
+rect 237 9 242 14
+rect 371 9 376 14
+rect 491 9 496 14
+rect 89 0 94 5
+rect 223 0 228 5
+rect 357 0 362 5
+rect 482 0 487 5
+<< m123contact >>
+rect 482 142 487 147
+rect 516 45 521 50
+<< metal3 >>
+rect 89 5 94 80
+rect 103 14 108 89
+rect 123 23 128 71
+rect 223 5 228 80
+rect 237 14 242 89
+rect 257 23 262 71
+rect 357 5 362 80
+rect 371 14 376 89
+rect 391 23 396 71
+rect 482 5 487 142
+rect 491 14 496 80
+rect 505 23 510 89
+rect 516 32 521 45
+rect 525 41 530 71
+use xor2p  s0
+timestamp 1795890557
+transform 1 0 10 0 1 45
+box -10 0 118 97
+use xor2p  s1
+timestamp 1795890557
+transform 1 0 144 0 1 45
+box -10 0 118 97
+use xor2p  s2
+timestamp 1795890557
+transform 1 0 278 0 1 45
+box -10 0 118 97
+use xor2p  s3
+timestamp 1795890557
+transform 1 0 412 0 1 45
+box -10 0 118 97
+<< labels >>
+rlabel m3contact 89 0 92 5 0 p0
+rlabel m3contact 223 0 226 5 0 p1
+rlabel m3contact 357 0 360 5 0 p2
+rlabel m3contact 491 9 494 14 0 p3
+rlabel m3contact 103 9 106 14 0 cin
+rlabel m3contact 237 9 240 14 0 c1
+rlabel m3contact 371 9 374 14 0 c2
+rlabel m3contact 505 18 508 23 0 c3
+rlabel m3contact 123 18 126 23 0 s0
+rlabel m3contact 257 18 260 23 0 s1
+rlabel m3contact 391 18 394 23 0 s2
+rlabel m3contact 525 36 528 41 0 s3
+rlabel m3contact 482 0 485 5 0 vdd
+rlabel m3contact 516 27 519 32 0 gnd
+<< end >>

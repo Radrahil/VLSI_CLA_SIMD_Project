@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1470" height="1184" font-family="Helvetica,Arial,sans-serif">
+<defs><marker id="a" viewBox="0 0 6 6" refX="3" refY="3" markerWidth="5" markerHeight="5" orient="auto"><circle cx="3" cy="3" r="2" fill="#c0392b"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="6" y="22" font-size="16" font-weight="bold">Rahil_Prakash_2025112011-Q7-floorplan of the full circuit (Fig. 1(i))</text>
+<rect x="12.7" y="931.2" width="1114.7" height="48.8" fill="#c8c87a" fill-opacity="0.22"/>
+<rect x="7.8" y="1130.2" width="1113.4" height="7.3" fill="#4a7ff0" fill-opacity="0.6"/>
+<rect x="18.8" y="934.9" width="1113.4" height="7.3" fill="#4a7ff0" fill-opacity="0.6"/>
+<text x="1142.0" y="1028.4" font-size="12" font-weight="bold">row 0</text>
+<text x="1142.0" y="1042.4" font-size="10.5">output DFFs (s0-s3, cout) + 20λ/10λ load inverters</text>
+<text x="1142.0" y="1056.4" font-size="10.5" fill="#555">height 169 λ (15.2 µm), 12 m2 tracks</text>
+<rect x="12.7" y="626.0" width="1114.7" height="97.7" fill="#c8c87a" fill-opacity="0.22"/>
+<rect x="7.8" y="920.2" width="1113.4" height="7.3" fill="#4a7ff0" fill-opacity="0.6"/>
+<rect x="18.8" y="629.7" width="1113.4" height="7.3" fill="#4a7ff0" fill-opacity="0.6"/>
+<text x="1142.0" y="770.8" font-size="12" font-weight="bold">row 1</text>
+<text x="1142.0" y="784.8" font-size="10.5">carry look-ahead block + sum block (4 TG-XOR slices)</text>
+<text x="1142.0" y="798.8" font-size="10.5" fill="#555">height 247 λ (22.2 µm), 14 m2 tracks</text>
+<rect x="12.7" y="372.1" width="1114.7" height="122.1" fill="#c8c87a" fill-opacity="0.22"/>
+<rect x="7.8" y="615.0" width="1113.4" height="7.3" fill="#4a7ff0" fill-opacity="0.6"/>
+<rect x="18.8" y="375.7" width="1113.4" height="7.3" fill="#4a7ff0" fill-opacity="0.6"/>
+<text x="1142.0" y="491.2" font-size="12" font-weight="bold">row 2</text>
+<text x="1142.0" y="505.2" font-size="10.5">P/G block: 4 bit slices (XOR, NAND2, NOR2)</text>
+<text x="1142.0" y="519.2" font-size="10.5" fill="#555">height 205 λ (18.4 µm), 6 m2 tracks</text>
+<rect x="12.7" y="206.0" width="1114.7" height="48.8" fill="#c8c87a" fill-opacity="0.22"/>
+<rect x="7.8" y="361.1" width="1113.4" height="7.3" fill="#4a7ff0" fill-opacity="0.6"/>
+<rect x="18.8" y="209.7" width="1113.4" height="7.3" fill="#4a7ff0" fill-opacity="0.6"/>
+<text x="1142.0" y="281.2" font-size="12" font-weight="bold">row 3</text>
+<text x="1142.0" y="295.2" font-size="10.5">input DFFs a0 b0 a1 b1 cin</text>
+<text x="1142.0" y="309.2" font-size="10.5" fill="#555">height 133 λ (12.0 µm), 8 m2 tracks</text>
+<rect x="12.7" y="40.0" width="1114.7" height="48.8" fill="#c8c87a" fill-opacity="0.22"/>
+<rect x="7.8" y="195.0" width="1113.4" height="7.3" fill="#4a7ff0" fill-opacity="0.6"/>
+<rect x="18.8" y="43.7" width="1113.4" height="7.3" fill="#4a7ff0" fill-opacity="0.6"/>
+<text x="1142.0" y="115.2" font-size="12" font-weight="bold">row 4</text>
+<text x="1142.0" y="129.2" font-size="10.5">input DFFs a2 b2 a3 b3</text>
+<text x="1142.0" y="143.2" font-size="10.5" fill="#555">height 133 λ (12.0 µm), 8 m2 tracks</text>
+<rect x="20.0" y="936.1" width="191.7" height="190.5" fill="#dbe8f7" stroke="#333" stroke-width="0.8"/>
+<text x="115.8" y="1035.3" font-size="11" text-anchor="middle">DFF s0</text>
+<rect x="216.6" y="936.1" width="191.7" height="190.5" fill="#dbe8f7" stroke="#333" stroke-width="0.8"/>
+<text x="312.4" y="1035.3" font-size="11" text-anchor="middle">DFF s1</text>
+<rect x="413.1" y="936.1" width="191.7" height="190.5" fill="#dbe8f7" stroke="#333" stroke-width="0.8"/>
+<text x="509.0" y="1035.3" font-size="11" text-anchor="middle">DFF s2</text>
+<rect x="609.7" y="936.1" width="191.7" height="190.5" fill="#dbe8f7" stroke="#333" stroke-width="0.8"/>
+<text x="705.5" y="1035.3" font-size="11" text-anchor="middle">DFF s3</text>
+<rect x="806.2" y="936.1" width="191.7" height="190.5" fill="#dbe8f7" stroke="#333" stroke-width="0.8"/>
+<text x="902.1" y="1035.3" font-size="11" text-anchor="middle">DFF cout</text>
+<rect x="1002.8" y="936.1" width="117.2" height="190.5" fill="#ececec" stroke="#333" stroke-width="0.8"/>
+<text x="1061.4" y="1035.3" font-size="11" text-anchor="middle">loads</text>
+<rect x="20.0" y="630.9" width="19.5" height="285.7" fill="#fff3c4" stroke="#333" stroke-width="0.8"/>
+<text x="29.8" y="777.7" font-size="8" text-anchor="middle">inv</text>
+<rect x="44.4" y="630.9" width="51.3" height="285.7" fill="#fff3c4" stroke="#333" stroke-width="0.8"/>
+<text x="70.1" y="777.7" font-size="8" text-anchor="middle">OAI12 c1</text>
+<rect x="100.6" y="630.9" width="19.5" height="285.7" fill="#fff3c4" stroke="#333" stroke-width="0.8"/>
+<text x="110.3" y="777.7" font-size="8" text-anchor="middle">inv</text>
+<rect x="125.0" y="630.9" width="105.0" height="285.7" fill="#fff3c4" stroke="#333" stroke-width="0.8"/>
+<text x="177.5" y="777.7" font-size="11" text-anchor="middle">OAI123 c2</text>
+<rect x="234.9" y="630.9" width="19.5" height="285.7" fill="#fff3c4" stroke="#333" stroke-width="0.8"/>
+<text x="244.6" y="777.7" font-size="8" text-anchor="middle">inv</text>
+<rect x="259.3" y="630.9" width="105.0" height="285.7" fill="#fff3c4" stroke="#333" stroke-width="0.8"/>
+<text x="311.8" y="777.7" font-size="11" text-anchor="middle">OAI123 c3</text>
+<rect x="369.2" y="630.9" width="105.0" height="285.7" fill="#fff3c4" stroke="#333" stroke-width="0.8"/>
+<text x="421.7" y="777.7" font-size="11" text-anchor="middle">OAI123 c4</text>
+<rect x="479.0" y="630.9" width="111.1" height="285.7" fill="#efe0f6" stroke="#333" stroke-width="0.8"/>
+<text x="534.6" y="777.7" font-size="11" text-anchor="middle">XOR s0</text>
+<rect x="595.0" y="630.9" width="111.1" height="285.7" fill="#efe0f6" stroke="#333" stroke-width="0.8"/>
+<text x="650.6" y="777.7" font-size="11" text-anchor="middle">XOR s1</text>
+<rect x="711.0" y="630.9" width="111.1" height="285.7" fill="#efe0f6" stroke="#333" stroke-width="0.8"/>
+<text x="766.6" y="777.7" font-size="11" text-anchor="middle">XOR s2</text>
+<rect x="827.0" y="630.9" width="111.1" height="285.7" fill="#efe0f6" stroke="#333" stroke-width="0.8"/>
+<text x="882.5" y="777.7" font-size="11" text-anchor="middle">XOR s3</text>
+<rect x="20.0" y="377.0" width="111.1" height="234.4" fill="#f7e6cf" stroke="#333" stroke-width="0.8"/>
+<text x="75.5" y="498.2" font-size="11" text-anchor="middle">XOR p0</text>
+<rect x="136.0" y="377.0" width="30.5" height="234.4" fill="#f9d9d4" stroke="#333" stroke-width="0.8"/>
+<text x="151.2" y="498.2" font-size="8" text-anchor="middle">NAND gn0</text>
+<rect x="171.4" y="377.0" width="30.5" height="234.4" fill="#e3f1d8" stroke="#333" stroke-width="0.8"/>
+<text x="186.6" y="498.2" font-size="8" text-anchor="middle">NOR tn0</text>
+<rect x="206.8" y="377.0" width="111.1" height="234.4" fill="#f7e6cf" stroke="#333" stroke-width="0.8"/>
+<text x="262.3" y="498.2" font-size="11" text-anchor="middle">XOR p1</text>
+<rect x="322.8" y="377.0" width="30.5" height="234.4" fill="#f9d9d4" stroke="#333" stroke-width="0.8"/>
+<text x="338.0" y="498.2" font-size="8" text-anchor="middle">NAND gn1</text>
+<rect x="358.2" y="377.0" width="30.5" height="234.4" fill="#e3f1d8" stroke="#333" stroke-width="0.8"/>
+<text x="373.4" y="498.2" font-size="8" text-anchor="middle">NOR tn1</text>
+<rect x="393.6" y="377.0" width="111.1" height="234.4" fill="#f7e6cf" stroke="#333" stroke-width="0.8"/>
+<text x="449.1" y="498.2" font-size="11" text-anchor="middle">XOR p2</text>
+<rect x="509.6" y="377.0" width="30.5" height="234.4" fill="#f9d9d4" stroke="#333" stroke-width="0.8"/>
+<text x="524.8" y="498.2" font-size="8" text-anchor="middle">NAND gn2</text>
+<rect x="545.0" y="377.0" width="30.5" height="234.4" fill="#e3f1d8" stroke="#333" stroke-width="0.8"/>
+<text x="560.2" y="498.2" font-size="8" text-anchor="middle">NOR tn2</text>
+<rect x="580.4" y="377.0" width="111.1" height="234.4" fill="#f7e6cf" stroke="#333" stroke-width="0.8"/>
+<text x="635.9" y="498.2" font-size="11" text-anchor="middle">XOR p3</text>
+<rect x="696.4" y="377.0" width="30.5" height="234.4" fill="#f9d9d4" stroke="#333" stroke-width="0.8"/>
+<text x="711.6" y="498.2" font-size="8" text-anchor="middle">NAND gn3</text>
+<rect x="731.8" y="377.0" width="30.5" height="234.4" fill="#e3f1d8" stroke="#333" stroke-width="0.8"/>
+<text x="747.0" y="498.2" font-size="8" text-anchor="middle">NOR tn3</text>
+<rect x="20.0" y="210.9" width="191.7" height="146.5" fill="#dbe8f7" stroke="#333" stroke-width="0.8"/>
+<text x="115.8" y="288.2" font-size="11" text-anchor="middle">DFF a0</text>
+<rect x="216.6" y="210.9" width="191.7" height="146.5" fill="#dbe8f7" stroke="#333" stroke-width="0.8"/>
+<text x="312.4" y="288.2" font-size="11" text-anchor="middle">DFF b0</text>
+<rect x="413.1" y="210.9" width="191.7" height="146.5" fill="#dbe8f7" stroke="#333" stroke-width="0.8"/>
+<text x="509.0" y="288.2" font-size="11" text-anchor="middle">DFF a1</text>
+<rect x="609.7" y="210.9" width="191.7" height="146.5" fill="#dbe8f7" stroke="#333" stroke-width="0.8"/>
+<text x="705.5" y="288.2" font-size="11" text-anchor="middle">DFF b1</text>
+<rect x="806.2" y="210.9" width="191.7" height="146.5" fill="#dbe8f7" stroke="#333" stroke-width="0.8"/>
+<text x="902.1" y="288.2" font-size="11" text-anchor="middle">DFF cin</text>
+<rect x="20.0" y="44.9" width="191.7" height="146.5" fill="#dbe8f7" stroke="#333" stroke-width="0.8"/>
+<text x="115.8" y="122.1" font-size="11" text-anchor="middle">DFF a2</text>
+<rect x="216.6" y="44.9" width="191.7" height="146.5" fill="#dbe8f7" stroke="#333" stroke-width="0.8"/>
+<text x="312.4" y="122.1" font-size="11" text-anchor="middle">DFF b2</text>
+<rect x="413.1" y="44.9" width="191.7" height="146.5" fill="#dbe8f7" stroke="#333" stroke-width="0.8"/>
+<text x="509.0" y="122.1" font-size="11" text-anchor="middle">DFF a3</text>
+<rect x="609.7" y="44.9" width="191.7" height="146.5" fill="#dbe8f7" stroke="#333" stroke-width="0.8"/>
+<text x="705.5" y="122.1" font-size="11" text-anchor="middle">DFF b3</text>
+<path d="M20.0 220.0 L216.6 220.0" stroke="#c0392b" stroke-width="1.5" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="118.3" y="216.0" font-size="11" fill="#c0392b" text-anchor="middle">DFF pitch 161 λ</text>
+<path d="M20.0 386.1 L206.8 386.1" stroke="#c0392b" stroke-width="1.5" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="113.4" y="382.1" font-size="11" fill="#c0392b" text-anchor="middle">P/G slice pitch 153 λ</text>
+<path d="M479.0 640.0 L595.0 640.0" stroke="#c0392b" stroke-width="1.5" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="537.0" y="636.0" font-size="11" fill="#c0392b" text-anchor="middle">sum slice pitch 95 λ</text>
+<path d="M1130.0 368.4 L1130.0 202.4" stroke="#c0392b" stroke-width="1.5" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="1125.0" y="285.4" font-size="11" fill="#c0392b" text-anchor="end">DFF row pitch 136 λ</text>
+<text x="20" y="1168" font-size="11">Total 921 λ × 899 λ = 82.9 µm × 80.9 µm.  Rails: gnd (bottom of each row) strapped on the left edge, vdd (top of each row) on the right edge; inter-row nets on vertical metal3.</text>
+</svg>

@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="1194" viewBox="0 0 620.0 1194.0" font-family="Helvetica,Arial,sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="6" y="20" font-size="15" font-weight="bold">Rahil_Prakash_2025112011-PartII-Q2-map-select generator: which part is which subcell</text>
+<g fill="#c8c87a" fill-opacity="0.35" stroke="#8f8f3a" stroke-width="0.90">
+<rect x="79.00" y="58.00" width="462.00" height="480.00"/>
+</g>
+<g fill="#3fae49" fill-opacity="0.85">
+<rect x="145.00" y="1000.00" width="6.00" height="60.00"/>
+<rect x="163.00" y="1000.00" width="18.00" height="60.00"/>
+<rect x="265.00" y="700.00" width="18.00" height="360.00"/>
+<rect x="295.00" y="700.00" width="42.00" height="360.00"/>
+<rect x="349.00" y="700.00" width="6.00" height="360.00"/>
+<rect x="439.00" y="880.00" width="6.00" height="180.00"/>
+<rect x="457.00" y="880.00" width="18.00" height="180.00"/>
+</g>
+<g fill="#b5813a" fill-opacity="0.85">
+<rect x="145.00" y="142.00" width="6.00" height="120.00"/>
+<rect x="163.00" y="142.00" width="18.00" height="120.00"/>
+<rect x="265.00" y="142.00" width="18.00" height="360.00"/>
+<rect x="295.00" y="142.00" width="6.00" height="360.00"/>
+<rect x="331.00" y="142.00" width="6.00" height="360.00"/>
+<rect x="349.00" y="142.00" width="6.00" height="360.00"/>
+<rect x="439.00" y="142.00" width="6.00" height="360.00"/>
+<rect x="457.00" y="142.00" width="18.00" height="360.00"/>
+</g>
+<g fill="#2c7a33" fill-opacity="0.95">
+<rect x="151.00" y="1000.00" width="12.00" height="60.00"/>
+<rect x="283.00" y="700.00" width="12.00" height="360.00"/>
+<rect x="337.00" y="700.00" width="12.00" height="360.00"/>
+<rect x="445.00" y="880.00" width="12.00" height="180.00"/>
+</g>
+<g fill="#7d5626" fill-opacity="0.95">
+<rect x="151.00" y="142.00" width="12.00" height="120.00"/>
+<rect x="283.00" y="142.00" width="12.00" height="360.00"/>
+<rect x="337.00" y="142.00" width="12.00" height="360.00"/>
+<rect x="445.00" y="142.00" width="12.00" height="360.00"/>
+</g>
+<g fill="#d23a2f" fill-opacity="0.85">
+<rect x="151.00" y="124.00" width="12.00" height="18.00"/>
+<rect x="283.00" y="124.00" width="12.00" height="18.00"/>
+<rect x="337.00" y="124.00" width="12.00" height="18.00"/>
+<rect x="445.00" y="124.00" width="12.00" height="18.00"/>
+<rect x="151.00" y="262.00" width="12.00" height="378.00"/>
+<rect x="151.00" y="670.00" width="12.00" height="330.00"/>
+<rect x="283.00" y="502.00" width="12.00" height="138.00"/>
+<rect x="337.00" y="502.00" width="12.00" height="84.00"/>
+<rect x="445.00" y="502.00" width="12.00" height="30.00"/>
+<rect x="283.00" y="670.00" width="12.00" height="30.00"/>
+<rect x="337.00" y="616.00" width="12.00" height="84.00"/>
+<rect x="445.00" y="562.00" width="12.00" height="318.00"/>
+<rect x="151.00" y="1060.00" width="12.00" height="18.00"/>
+<rect x="283.00" y="1060.00" width="12.00" height="18.00"/>
+<rect x="337.00" y="1060.00" width="12.00" height="18.00"/>
+<rect x="445.00" y="1060.00" width="12.00" height="18.00"/>
+</g>
+<g fill="#4a7ff0" fill-opacity="0.45">
+<rect x="109.00" y="76.00" width="456.00" height="6.00"/>
+<rect x="109.00" y="82.00" width="18.00" height="24.00"/>
+<rect x="151.00" y="82.00" width="96.00" height="24.00"/>
+<rect x="271.00" y="82.00" width="96.00" height="24.00"/>
+<rect x="391.00" y="82.00" width="174.00" height="24.00"/>
+<rect x="109.00" y="106.00" width="456.00" height="6.00"/>
+<rect x="115.00" y="112.00" width="30.00" height="30.00"/>
+<rect x="301.00" y="112.00" width="30.00" height="30.00"/>
+<rect x="409.00" y="112.00" width="30.00" height="30.00"/>
+<rect x="181.00" y="262.00" width="30.00" height="324.00"/>
+<rect x="181.00" y="616.00" width="30.00" height="384.00"/>
+<rect x="235.00" y="502.00" width="30.00" height="30.00"/>
+<rect x="355.00" y="502.00" width="30.00" height="30.00"/>
+<rect x="235.00" y="562.00" width="30.00" height="138.00"/>
+<rect x="475.00" y="502.00" width="30.00" height="138.00"/>
+<rect x="475.00" y="670.00" width="30.00" height="210.00"/>
+<rect x="115.00" y="1060.00" width="30.00" height="30.00"/>
+<rect x="355.00" y="1060.00" width="30.00" height="30.00"/>
+<rect x="409.00" y="1060.00" width="30.00" height="30.00"/>
+<rect x="55.00" y="1090.00" width="456.00" height="6.00"/>
+<rect x="55.00" y="1096.00" width="72.00" height="24.00"/>
+<rect x="151.00" y="1096.00" width="96.00" height="24.00"/>
+<rect x="271.00" y="1096.00" width="96.00" height="24.00"/>
+<rect x="391.00" y="1096.00" width="120.00" height="24.00"/>
+<rect x="55.00" y="1120.00" width="456.00" height="6.00"/>
+</g>
+<g fill="#b05ee8" fill-opacity="0.45">
+<rect x="265.00" y="532.00" width="90.00" height="30.00"/>
+<rect x="385.00" y="532.00" width="42.00" height="30.00"/>
+<rect x="211.00" y="586.00" width="114.00" height="30.00"/>
+</g>
+<g fill="#3fae49" fill-opacity="1.0" stroke="#000" stroke-width="0.90">
+<rect x="115.00" y="1000.00" width="30.00" height="60.00"/>
+<path d="M115.00 1000.00L145.00 1060.00M115.00 1060.00L145.00 1000.00" stroke="#000" stroke-width="0.72" fill="none"/>
+<rect x="181.00" y="1000.00" width="30.00" height="60.00"/>
+<path d="M181.00 1000.00L211.00 1060.00M181.00 1060.00L211.00 1000.00" stroke="#000" stroke-width="0.72" fill="none"/>
+<rect x="235.00" y="700.00" width="30.00" height="360.00"/>
+<path d="M235.00 700.00L265.00 1060.00M235.00 1060.00L265.00 700.00" stroke="#000" stroke-width="0.72" fill="none"/>
+<rect x="355.00" y="700.00" width="30.00" height="360.00"/>
+<path d="M355.00 700.00L385.00 1060.00M355.00 1060.00L385.00 700.00" stroke="#000" stroke-width="0.72" fill="none"/>
+<rect x="409.00" y="880.00" width="30.00" height="180.00"/>
+<path d="M409.00 880.00L439.00 1060.00M409.00 1060.00L439.00 880.00" stroke="#000" stroke-width="0.72" fill="none"/>
+<rect x="475.00" y="880.00" width="30.00" height="180.00"/>
+<path d="M475.00 880.00L505.00 1060.00M475.00 1060.00L505.00 880.00" stroke="#000" stroke-width="0.72" fill="none"/>
+</g>
+<g fill="#b5813a" fill-opacity="1.0" stroke="#000" stroke-width="0.90">
+<rect x="115.00" y="142.00" width="30.00" height="120.00"/>
+<path d="M115.00 142.00L145.00 262.00M115.00 262.00L145.00 142.00" stroke="#000" stroke-width="0.72" fill="none"/>
+<rect x="181.00" y="142.00" width="30.00" height="120.00"/>
+<path d="M181.00 142.00L211.00 262.00M181.00 262.00L211.00 142.00" stroke="#000" stroke-width="0.72" fill="none"/>
+<rect x="235.00" y="142.00" width="30.00" height="360.00"/>
+<path d="M235.00 142.00L265.00 502.00M235.00 502.00L265.00 142.00" stroke="#000" stroke-width="0.72" fill="none"/>
+<rect x="301.00" y="142.00" width="30.00" height="360.00"/>
+<path d="M301.00 142.00L331.00 502.00M301.00 502.00L331.00 142.00" stroke="#000" stroke-width="0.72" fill="none"/>
+<rect x="355.00" y="142.00" width="30.00" height="360.00"/>
+<path d="M355.00 142.00L385.00 502.00M355.00 502.00L385.00 142.00" stroke="#000" stroke-width="0.72" fill="none"/>
+<rect x="409.00" y="142.00" width="30.00" height="360.00"/>
+<path d="M409.00 142.00L439.00 502.00M409.00 502.00L439.00 142.00" stroke="#000" stroke-width="0.72" fill="none"/>
+<rect x="475.00" y="142.00" width="30.00" height="360.00"/>
+<path d="M475.00 142.00L505.00 502.00M475.00 502.00L505.00 142.00" stroke="#000" stroke-width="0.72" fill="none"/>
+</g>
+<g fill="#e3a2c4" fill-opacity="1.0" stroke="#000" stroke-width="0.90">
+<rect x="127.00" y="1096.00" width="24.00" height="24.00"/>
+<path d="M127.00 1096.00L151.00 1120.00M127.00 1120.00L151.00 1096.00" stroke="#000" stroke-width="0.72" fill="none"/>
+<rect x="247.00" y="1096.00" width="24.00" height="24.00"/>
+<path d="M247.00 1096.00L271.00 1120.00M247.00 1120.00L271.00 1096.00" stroke="#000" stroke-width="0.72" fill="none"/>
+<rect x="367.00" y="1096.00" width="24.00" height="24.00"/>
+<path d="M367.00 1096.00L391.00 1120.00M367.00 1120.00L391.00 1096.00" stroke="#000" stroke-width="0.72" fill="none"/>
+</g>
+<g fill="#a8d8a0" fill-opacity="1.0" stroke="#000" stroke-width="0.90">
+<rect x="127.00" y="82.00" width="24.00" height="24.00"/>
+<path d="M127.00 82.00L151.00 106.00M127.00 106.00L151.00 82.00" stroke="#000" stroke-width="0.72" fill="none"/>
+<rect x="247.00" y="82.00" width="24.00" height="24.00"/>
+<path d="M247.00 82.00L271.00 106.00M247.00 106.00L271.00 82.00" stroke="#000" stroke-width="0.72" fill="none"/>
+<rect x="367.00" y="82.00" width="24.00" height="24.00"/>
+<path d="M367.00 82.00L391.00 106.00M367.00 106.00L391.00 82.00" stroke="#000" stroke-width="0.72" fill="none"/>
+</g>
+<g fill="#7c5fd0" fill-opacity="1.0" stroke="#000" stroke-width="0.90">
+<rect x="181.00" y="586.00" width="30.00" height="30.00"/>
+<path d="M181.00 586.00L211.00 616.00M181.00 616.00L211.00 586.00" stroke="#000" stroke-width="0.72" fill="none"/>
+<rect x="235.00" y="532.00" width="30.00" height="30.00"/>
+<path d="M235.00 532.00L265.00 562.00M235.00 562.00L265.00 532.00" stroke="#000" stroke-width="0.72" fill="none"/>
+<rect x="355.00" y="532.00" width="30.00" height="30.00"/>
+<path d="M355.00 532.00L385.00 562.00M355.00 562.00L385.00 532.00" stroke="#000" stroke-width="0.72" fill="none"/>
+<rect x="475.00" y="640.00" width="30.00" height="30.00"/>
+<path d="M475.00 640.00L505.00 670.00M475.00 670.00L505.00 640.00" stroke="#000" stroke-width="0.72" fill="none"/>
+</g>
+<g fill="#d23a2f" fill-opacity="1.0" stroke="#000" stroke-width="0.90">
+<rect x="133.00" y="640.00" width="30.00" height="30.00"/>
+<path d="M133.00 640.00L163.00 670.00M133.00 670.00L163.00 640.00" stroke="#000" stroke-width="0.72" fill="none"/>
+<rect x="427.00" y="532.00" width="30.00" height="30.00"/>
+<path d="M427.00 532.00L457.00 562.00M427.00 562.00L457.00 532.00" stroke="#000" stroke-width="0.72" fill="none"/>
+<rect x="325.00" y="586.00" width="30.00" height="30.00"/>
+<path d="M325.00 586.00L355.00 616.00M325.00 616.00L355.00 586.00" stroke="#000" stroke-width="0.72" fill="none"/>
+<rect x="283.00" y="640.00" width="30.00" height="30.00"/>
+<path d="M283.00 640.00L313.00 670.00M283.00 670.00L313.00 640.00" stroke="#000" stroke-width="0.72" fill="none"/>
+</g>
+<rect x="115.0" y="64.0" width="96.0" height="1056.0" fill="#64748b" fill-opacity="0.16" stroke="#64748b" stroke-width="1.4"/>
+<text x="163.0" y="79.0" font-size="13.0" text-anchor="middle" font-weight="bold" fill="#64748b" stroke="#fff" stroke-width="2.6" paint-order="stroke">sgm</text>
+<text x="163.0" y="94.0" font-size="10.4" text-anchor="middle" fill="#111" stroke="#fff" stroke-width="2.2" paint-order="stroke">INV</text>
+<rect x="235.0" y="64.0" width="150.0" height="1056.0" fill="#dc2626" fill-opacity="0.16" stroke="#dc2626" stroke-width="1.4"/>
+<text x="310.0" y="79.0" font-size="13.0" text-anchor="middle" font-weight="bold" fill="#dc2626" stroke="#fff" stroke-width="2.6" paint-order="stroke">sgn</text>
+<text x="310.0" y="94.0" font-size="10.4" text-anchor="middle" fill="#111" stroke="#fff" stroke-width="2.2" paint-order="stroke">NAND2 ×3</text>
+<rect x="409.0" y="64.0" width="96.0" height="1056.0" fill="#475569" fill-opacity="0.16" stroke="#475569" stroke-width="1.4"/>
+<text x="457.0" y="79.0" font-size="13.0" text-anchor="middle" font-weight="bold" fill="#475569" stroke="#fff" stroke-width="2.6" paint-order="stroke">sgi</text>
+<text x="457.0" y="94.0" font-size="10.4" text-anchor="middle" fill="#111" stroke="#fff" stroke-width="2.2" paint-order="stroke">INV ×3</text>
+<rect x="97.0" y="46.0" width="426.0" height="1092.0" fill="none" stroke="#111" stroke-width="1.6" stroke-dasharray="6,4"/>
+<text x="115.0" y="1135.0" font-size="11" font-weight="bold" fill="#111" stroke="#fff" stroke-width="3" paint-order="stroke">select generator</text>
+<rect x="115.0" y="42.0" width="11" height="11" fill="#64748b" fill-opacity="0.35" stroke="#64748b"/><text x="130.0" y="52.0" font-size="11">INV (mode)</text>
+<rect x="203.0" y="42.0" width="11" height="11" fill="#dc2626" fill-opacity="0.35" stroke="#dc2626"/><text x="218.0" y="52.0" font-size="11">NAND2 ×3 (sel̅)</text>
+<rect x="322.0" y="42.0" width="11" height="11" fill="#475569" fill-opacity="0.35" stroke="#475569"/><text x="337.0" y="52.0" font-size="11">INV ×3 (sel)</text>
+<rect x="8" y="1161.0" width="133.3" height="4" fill="#000"/><text x="145.3" y="1166.0" font-size="11">2 µm</text>
+<rect x="193.33333333333331" y="1156.0" width="12" height="12" fill="#c8c87a" fill-opacity="0.6" stroke="#555" stroke-width="0.5"/><text x="209.33333333333331" y="1166.0" font-size="11">n-well</text>
+<rect x="257.3333333333333" y="1156.0" width="12" height="12" fill="#3fae49" fill-opacity="0.85" stroke="#555" stroke-width="0.5"/><text x="273.3333333333333" y="1166.0" font-size="11">n-diff</text>
+<rect x="321.3333333333333" y="1156.0" width="12" height="12" fill="#b5813a" fill-opacity="0.85" stroke="#555" stroke-width="0.5"/><text x="337.3333333333333" y="1166.0" font-size="11">p-diff</text>
+<rect x="385.3333333333333" y="1156.0" width="12" height="12" fill="#d23a2f" fill-opacity="0.85" stroke="#555" stroke-width="0.5"/><text x="401.3333333333333" y="1166.0" font-size="11">poly</text>
+<rect x="435.3333333333333" y="1156.0" width="12" height="12" fill="#4a7ff0" fill-opacity="0.6" stroke="#555" stroke-width="0.5"/><text x="451.3333333333333" y="1166.0" font-size="11">metal1</text>
+<rect x="499.3333333333333" y="1156.0" width="12" height="12" fill="#b05ee8" fill-opacity="0.6" stroke="#555" stroke-width="0.5"/><text x="515.3333333333333" y="1166.0" font-size="11">metal2</text>
+<rect x="8" y="1174.0" width="12" height="12" fill="#28c9d6" fill-opacity="0.6" stroke="#555" stroke-width="0.5"/><text x="24" y="1184.0" font-size="11">metal3</text>
+<rect x="72" y="1174.0" width="12" height="12" fill="#e0a800" fill-opacity="0.6" stroke="#555" stroke-width="0.5"/><text x="88" y="1184.0" font-size="11">metal4</text>
+<rect x="136" y="1174.0" width="12" height="12" fill="#e8507a" fill-opacity="0.6" stroke="#555" stroke-width="0.5"/><text x="152" y="1184.0" font-size="11">metal5</text>
+<rect x="200" y="1174.0" width="12" height="12" fill="#7c5fd0" fill-opacity="1.0" stroke="#555" stroke-width="0.5"/><text x="216" y="1184.0" font-size="11">contact / via</text>
+</svg>

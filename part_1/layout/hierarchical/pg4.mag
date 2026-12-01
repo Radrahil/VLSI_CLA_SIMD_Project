@@ -1,0 +1,257 @@
+magic
+tech scmos
+timestamp 1795890559
+<< checkpaint >>
+rect -67 145 1141 285
+rect -8 127 1141 145
+rect -67 117 1141 127
+rect -67 -13 1223 117
+rect 22 -22 1223 -13
+rect 22 -67 1210 -22
+<< metal1 >>
+rect 0 217 1074 218
+rect 0 212 1026 217
+rect 1031 212 1074 217
+rect 59 133 69 212
+rect 160 189 170 212
+rect 228 209 238 212
+rect 329 133 339 212
+rect 430 189 440 212
+rect 498 209 508 212
+rect 599 133 609 212
+rect 700 189 710 212
+rect 768 209 778 212
+rect 869 133 879 212
+rect 970 189 980 212
+rect 1038 209 1048 212
+rect 0 59 1074 60
+rect 0 54 1035 59
+rect 1040 54 1074 59
+<< metal2 >>
+rect 1074 45 1156 50
+rect 1040 36 1117 41
+rect 1031 27 1104 32
+rect 128 18 145 23
+rect 196 18 213 23
+rect 264 18 307 23
+rect 398 18 415 23
+rect 466 18 483 23
+rect 534 18 577 23
+rect 668 18 685 23
+rect 736 18 753 23
+rect 804 18 847 23
+rect 938 18 955 23
+rect 1006 18 1091 23
+rect 108 9 170 14
+rect 175 9 234 14
+rect 239 9 281 14
+rect 378 9 440 14
+rect 445 9 504 14
+rect 509 9 551 14
+rect 648 9 710 14
+rect 715 9 774 14
+rect 779 9 821 14
+rect 918 9 980 14
+rect 985 9 1044 14
+rect 1049 9 1130 14
+rect 94 0 179 5
+rect 184 0 243 5
+rect 248 0 294 5
+rect 364 0 449 5
+rect 454 0 513 5
+rect 518 0 564 5
+rect 634 0 719 5
+rect 724 0 783 5
+rect 788 0 834 5
+rect 904 0 989 5
+rect 994 0 1053 5
+rect 1058 0 1143 5
+<< m3contact >>
+rect 191 128 196 133
+rect 461 128 466 133
+rect 731 128 736 133
+rect 1001 128 1006 133
+rect 170 119 175 124
+rect 440 119 445 124
+rect 710 119 715 124
+rect 980 119 985 124
+rect 179 110 184 115
+rect 234 108 239 113
+rect 449 110 454 115
+rect 504 108 509 113
+rect 719 110 724 115
+rect 774 108 779 113
+rect 989 110 994 115
+rect 1044 108 1049 113
+rect 243 99 248 104
+rect 513 99 518 104
+rect 783 99 788 104
+rect 1053 99 1058 104
+rect 103 93 108 98
+rect 259 90 264 95
+rect 373 93 378 98
+rect 529 90 534 95
+rect 643 93 648 98
+rect 799 90 804 95
+rect 913 93 918 98
+rect 1069 90 1074 95
+rect 89 84 94 89
+rect 359 84 364 89
+rect 629 84 634 89
+rect 899 84 904 89
+rect 123 75 128 80
+rect 393 75 398 80
+rect 663 75 668 80
+rect 933 75 938 80
+rect 1069 45 1074 50
+rect 1035 36 1040 41
+rect 1026 27 1031 32
+rect 123 18 128 23
+rect 191 18 196 23
+rect 259 18 264 23
+rect 393 18 398 23
+rect 461 18 466 23
+rect 529 18 534 23
+rect 663 18 668 23
+rect 731 18 736 23
+rect 799 18 804 23
+rect 933 18 938 23
+rect 1001 18 1006 23
+rect 103 9 108 14
+rect 170 9 175 14
+rect 234 9 239 14
+rect 373 9 378 14
+rect 440 9 445 14
+rect 504 9 509 14
+rect 643 9 648 14
+rect 710 9 715 14
+rect 774 9 779 14
+rect 913 9 918 14
+rect 980 9 985 14
+rect 1044 9 1049 14
+rect 89 0 94 5
+rect 179 0 184 5
+rect 243 0 248 5
+rect 359 0 364 5
+rect 449 0 454 5
+rect 513 0 518 5
+rect 629 0 634 5
+rect 719 0 724 5
+rect 783 0 788 5
+rect 899 0 904 5
+rect 989 0 994 5
+rect 1053 0 1058 5
+<< m123contact >>
+rect 1026 212 1031 217
+rect 1035 54 1040 59
+<< metal3 >>
+rect 89 5 94 84
+rect 103 14 108 93
+rect 123 23 128 75
+rect 170 14 175 119
+rect 179 5 184 110
+rect 191 23 196 128
+rect 234 14 239 108
+rect 243 5 248 99
+rect 259 23 264 90
+rect 359 5 364 84
+rect 373 14 378 93
+rect 393 23 398 75
+rect 440 14 445 119
+rect 449 5 454 110
+rect 461 23 466 128
+rect 504 14 509 108
+rect 513 5 518 99
+rect 529 23 534 90
+rect 629 5 634 84
+rect 643 14 648 93
+rect 663 23 668 75
+rect 710 14 715 119
+rect 719 5 724 110
+rect 731 23 736 128
+rect 774 14 779 108
+rect 783 5 788 99
+rect 799 23 804 90
+rect 899 5 904 84
+rect 913 14 918 93
+rect 933 23 938 75
+rect 980 14 985 119
+rect 989 5 994 110
+rect 1001 23 1006 128
+rect 1026 32 1031 212
+rect 1035 41 1040 54
+rect 1044 14 1049 108
+rect 1053 5 1058 99
+rect 1069 50 1074 90
+use nand2_x2  g0
+timestamp 1795890557
+transform 1 0 144 0 1 54
+box -10 0 52 138
+use nand2_x2  g1
+timestamp 1795890557
+transform 1 0 414 0 1 54
+box -10 0 52 138
+use nand2_x2  g2
+timestamp 1795890557
+transform 1 0 684 0 1 54
+box -10 0 52 138
+use nand2_x2  g3
+timestamp 1795890557
+transform 1 0 954 0 1 54
+box -10 0 52 138
+use xor2p_h  px0
+timestamp 1795890558
+transform 1 0 10 0 1 54
+box -10 0 118 82
+use xor2p_h  px1
+timestamp 1795890558
+transform 1 0 280 0 1 54
+box -10 0 118 82
+use xor2p_h  px2
+timestamp 1795890558
+transform 1 0 550 0 1 54
+box -10 0 118 82
+use xor2p_h  px3
+timestamp 1795890558
+transform 1 0 820 0 1 54
+box -10 0 118 82
+use nor2_x2  t0
+timestamp 1795890557
+transform 1 0 212 0 1 54
+box -10 0 52 158
+use nor2_x2  t1
+timestamp 1795890557
+transform 1 0 482 0 1 54
+box -10 0 52 158
+use nor2_x2  t2
+timestamp 1795890557
+transform 1 0 752 0 1 54
+box -10 0 52 158
+use nor2_x2  t3
+timestamp 1795890557
+transform 1 0 1022 0 1 54
+box -10 0 52 158
+<< labels >>
+rlabel m3contact 89 0 92 5 0 a0
+rlabel m3contact 359 0 362 5 0 a1
+rlabel m3contact 629 0 632 5 0 a2
+rlabel m3contact 899 0 902 5 0 a3
+rlabel m3contact 103 9 106 14 0 b0
+rlabel m3contact 373 9 376 14 0 b1
+rlabel m3contact 643 9 646 14 0 b2
+rlabel m3contact 913 9 916 14 0 b3
+rlabel m3contact 123 18 126 23 0 p0
+rlabel m3contact 393 18 396 23 0 p1
+rlabel m3contact 663 18 666 23 0 p2
+rlabel m3contact 933 18 936 23 0 p3
+rlabel m3contact 191 18 194 23 0 gn0
+rlabel m3contact 461 18 464 23 0 gn1
+rlabel m3contact 731 18 734 23 0 gn2
+rlabel m3contact 1001 18 1004 23 0 gn3
+rlabel m3contact 259 18 262 23 0 tn0
+rlabel m3contact 529 18 532 23 0 tn1
+rlabel m3contact 799 18 802 23 0 tn2
+rlabel m3contact 1069 45 1072 50 0 tn3
+rlabel m3contact 1026 27 1029 32 0 vdd
+rlabel m3contact 1035 36 1038 41 0 gnd
+<< end >>

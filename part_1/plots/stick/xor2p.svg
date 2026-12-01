@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="678" height="622" viewBox="0 0 678 622" font-family="Helvetica,Arial,sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="10" y="16" font-size="10" fill="#555">Rahil_Prakash_2025112011-Euler-stick-xor2p</text>
+<text x="10" y="31" font-size="14" font-weight="bold">Transmission-gate XOR, y = a⊕b</text>
+<text x="172" y="54" font-size="13" font-weight="bold" text-anchor="middle">pull-down (nMOS)</text>
+<path d="M94.9 225.5 Q133.5 247.8 172.0 270.0" fill="none" stroke="#1d4ed8" stroke-width="2.4"/>
+<rect x="100.6" y="230.7" width="38" height="17" rx="4" fill="#fff" stroke="#1d4ed8" stroke-width="1"/><text x="119.6" y="243.7" font-size="11" text-anchor="middle" fill="#1d4ed8" font-weight="bold">1: a</text>
+<path d="M172.0 270.0 Q133.5 203.2 94.9 136.5" fill="none" stroke="#1d4ed8" stroke-width="2.4"/>
+<rect x="100.6" y="170.2" width="38" height="17" rx="4" fill="#fff" stroke="#1d4ed8" stroke-width="1"/><text x="119.6" y="183.2" font-size="11" text-anchor="middle" fill="#1d4ed8" font-weight="bold">2: b</text>
+<path d="M94.9 136.5 Q133.5 114.3 172.0 92.0" fill="none" stroke="#1d4ed8" stroke-width="2.4"/>
+<rect x="114.5" y="105.3" width="38" height="17" rx="4" fill="#fff" stroke="#1d4ed8" stroke-width="1"/><text x="133.5" y="118.3" font-size="11" text-anchor="middle" fill="#1d4ed8" font-weight="bold">3: ab</text>
+<path d="M172.0 92.0 Q210.5 114.2 249.1 136.5" fill="none" stroke="#1d4ed8" stroke-width="2.4"/>
+<rect x="191.5" y="105.2" width="38" height="17" rx="4" fill="#fff" stroke="#1d4ed8" stroke-width="1"/><text x="210.5" y="118.2" font-size="11" text-anchor="middle" fill="#1d4ed8" font-weight="bold">4: a</text>
+<path d="M172.0 270.0 Q210.5 247.8 249.1 225.5" fill="none" stroke="#c2410c" stroke-width="2.4" stroke-dasharray="6,4"/>
+<rect x="205.4" y="230.7" width="38" height="17" rx="4" fill="#fff" stroke="#c2410c" stroke-width="1"/><text x="224.4" y="243.7" font-size="11" text-anchor="middle" fill="#c2410c" font-weight="bold">5: m</text>
+<circle cx="172.0" cy="270.0" r="15" fill="#fde68a" stroke="#111" stroke-width="1.6"/><text x="172.0" y="274.0" font-size="11" text-anchor="middle">gnd</text>
+<circle cx="94.9" cy="225.5" r="12" fill="#fff" stroke="#111" stroke-width="1.6"/><text x="94.9" y="229.5" font-size="11" text-anchor="middle">ab</text>
+<circle cx="94.9" cy="136.5" r="12" fill="#fff" stroke="#111" stroke-width="1.6"/><text x="94.9" y="140.5" font-size="11" text-anchor="middle">bb</text>
+<circle cx="172.0" cy="92.0" r="12" fill="#fff" stroke="#111" stroke-width="1.6"/><text x="172.0" y="96.0" font-size="11" text-anchor="middle">m</text>
+<circle cx="249.1" cy="136.5" r="12" fill="#fff" stroke="#111" stroke-width="1.6"/><text x="249.1" y="140.5" font-size="11" text-anchor="middle">b</text>
+<circle cx="249.1" cy="225.5" r="12" fill="#fff" stroke="#111" stroke-width="1.6"/><text x="249.1" y="229.5" font-size="11" text-anchor="middle">y</text>
+<text x="172" y="306" font-size="11" text-anchor="middle" fill="#333">gate order: a → b → ab → a  |  m</text>
+<text x="506" y="54" font-size="13" font-weight="bold" text-anchor="middle">pull-up (pMOS)</text>
+<path d="M428.9 225.5 Q467.5 247.8 506.0 270.0" fill="none" stroke="#1d4ed8" stroke-width="2.4"/>
+<rect x="434.6" y="230.7" width="38" height="17" rx="4" fill="#fff" stroke="#1d4ed8" stroke-width="1"/><text x="453.6" y="243.7" font-size="11" text-anchor="middle" fill="#1d4ed8" font-weight="bold">1: a</text>
+<path d="M506.0 270.0 Q467.5 203.2 428.9 136.5" fill="none" stroke="#1d4ed8" stroke-width="2.4"/>
+<rect x="434.6" y="170.2" width="38" height="17" rx="4" fill="#fff" stroke="#1d4ed8" stroke-width="1"/><text x="453.6" y="183.2" font-size="11" text-anchor="middle" fill="#1d4ed8" font-weight="bold">2: b</text>
+<path d="M428.9 136.5 Q467.5 114.3 506.0 92.0" fill="none" stroke="#1d4ed8" stroke-width="2.4"/>
+<rect x="448.5" y="105.3" width="38" height="17" rx="4" fill="#fff" stroke="#1d4ed8" stroke-width="1"/><text x="467.5" y="118.3" font-size="11" text-anchor="middle" fill="#1d4ed8" font-weight="bold">3: a</text>
+<path d="M506.0 92.0 Q544.5 114.2 583.1 136.5" fill="none" stroke="#1d4ed8" stroke-width="2.4"/>
+<rect x="525.5" y="105.2" width="38" height="17" rx="4" fill="#fff" stroke="#1d4ed8" stroke-width="1"/><text x="544.5" y="118.2" font-size="11" text-anchor="middle" fill="#1d4ed8" font-weight="bold">4: ab</text>
+<path d="M506.0 270.0 Q544.5 247.8 583.1 225.5" fill="none" stroke="#c2410c" stroke-width="2.4" stroke-dasharray="6,4"/>
+<rect x="539.4" y="230.7" width="38" height="17" rx="4" fill="#fff" stroke="#c2410c" stroke-width="1"/><text x="558.4" y="243.7" font-size="11" text-anchor="middle" fill="#c2410c" font-weight="bold">5: m</text>
+<circle cx="506.0" cy="270.0" r="15" fill="#fde68a" stroke="#111" stroke-width="1.6"/><text x="506.0" y="274.0" font-size="11" text-anchor="middle">vdd</text>
+<circle cx="428.9" cy="225.5" r="12" fill="#fff" stroke="#111" stroke-width="1.6"/><text x="428.9" y="229.5" font-size="11" text-anchor="middle">ab</text>
+<circle cx="428.9" cy="136.5" r="12" fill="#fff" stroke="#111" stroke-width="1.6"/><text x="428.9" y="140.5" font-size="11" text-anchor="middle">bb</text>
+<circle cx="506.0" cy="92.0" r="12" fill="#fff" stroke="#111" stroke-width="1.6"/><text x="506.0" y="96.0" font-size="11" text-anchor="middle">m</text>
+<circle cx="583.1" cy="136.5" r="12" fill="#fff" stroke="#111" stroke-width="1.6"/><text x="583.1" y="140.5" font-size="11" text-anchor="middle">b</text>
+<circle cx="583.1" cy="225.5" r="12" fill="#fff" stroke="#111" stroke-width="1.6"/><text x="583.1" y="229.5" font-size="11" text-anchor="middle">y</text>
+<text x="506" y="306" font-size="11" text-anchor="middle" fill="#333">gate order: a → b → a → ab  |  m</text>
+<text x="20" y="324" font-size="13" font-weight="bold">stick diagram (same order as the layout)</text>
+<line x1="20" y1="346" x2="607.4" y2="346" stroke="#4a7ff0" stroke-width="7"/><text x="22" y="339" font-size="11">vdd</text>
+<line x1="20" y1="570" x2="607.4" y2="570" stroke="#4a7ff0" stroke-width="7"/><text x="22" y="588" font-size="11">gnd</text>
+<rect x="20" y="360" width="587.4" height="40" fill="#e9e7b0" fill-opacity="0.45" stroke="#b5b56a" stroke-dasharray="4,3"/><text x="603.4" y="357" font-size="10" text-anchor="end" fill="#777">n-well</text>
+<line x1="32.0" y1="536" x2="416.0" y2="536" stroke="#3fae49" stroke-width="13" stroke-linecap="round"/>
+<line x1="487.4" y1="536" x2="595.4" y2="536" stroke="#3fae49" stroke-width="13" stroke-linecap="round"/>
+<line x1="32.0" y1="380" x2="416.0" y2="380" stroke="#c8923f" stroke-width="13" stroke-linecap="round"/>
+<line x1="487.4" y1="380" x2="595.4" y2="380" stroke="#c8923f" stroke-width="13" stroke-linecap="round"/>
+<line x1="34.0" y1="420" x2="377.0" y2="420" stroke="#4a7ff0" stroke-width="3" opacity="0.75"/><text x="31.0" y="424" font-size="10" text-anchor="end" fill="#1e3a8a">ab</text>
+<line x1="80.0" y1="435" x2="368.0" y2="435" stroke="#4a7ff0" stroke-width="3" opacity="0.75"/><text x="77.0" y="439" font-size="10" text-anchor="end" fill="#1e3a8a">a</text>
+<line x1="172.0" y1="450" x2="414.0" y2="450" stroke="#4a7ff0" stroke-width="3" opacity="0.75"/><text x="169.0" y="454" font-size="10" text-anchor="end" fill="#1e3a8a">b</text>
+<line x1="218.0" y1="465" x2="230.0" y2="465" stroke="#4a7ff0" stroke-width="3" opacity="0.75"/><text x="215.0" y="469" font-size="10" text-anchor="end" fill="#1e3a8a">bb</text>
+<line x1="310.0" y1="480" x2="547.4" y2="480" stroke="#4a7ff0" stroke-width="3" opacity="0.75"/><text x="307.0" y="484" font-size="10" text-anchor="end" fill="#1e3a8a">m</text>
+<line x1="581.4" y1="495" x2="593.4" y2="495" stroke="#4a7ff0" stroke-width="3" opacity="0.75"/><text x="578.4" y="499" font-size="10" text-anchor="end" fill="#1e3a8a">y</text>
+<rect x="35" y="531" width="10" height="10" fill="#111"/>
+<line x1="40" y1="536" x2="40" y2="420" stroke="#4a7ff0" stroke-width="4"/><circle cx="40" cy="420" r="3.5" fill="#111"/>
+<rect x="35" y="375" width="10" height="10" fill="#111"/>
+<line x1="40" y1="380" x2="40" y2="420" stroke="#4a7ff0" stroke-width="4"/><circle cx="40" cy="420" r="3.5" fill="#111"/>
+<line x1="86" y1="364" x2="86" y2="552" stroke="#d23a2f" stroke-width="4"/>
+<rect x="82" y="431" width="8" height="8" fill="#111"/>
+<rect x="127" y="531" width="10" height="10" fill="#111"/>
+<line x1="132" y1="536" x2="132" y2="570" stroke="#4a7ff0" stroke-width="4"/>
+<rect x="127" y="375" width="10" height="10" fill="#111"/>
+<line x1="132" y1="380" x2="132" y2="346" stroke="#4a7ff0" stroke-width="4"/>
+<line x1="178" y1="364" x2="178" y2="552" stroke="#d23a2f" stroke-width="4"/>
+<rect x="174" y="446" width="8" height="8" fill="#111"/>
+<rect x="219" y="531" width="10" height="10" fill="#111"/>
+<line x1="224" y1="536" x2="224" y2="465" stroke="#4a7ff0" stroke-width="4"/><circle cx="224" cy="465" r="3.5" fill="#111"/>
+<rect x="219" y="375" width="10" height="10" fill="#111"/>
+<line x1="224" y1="380" x2="224" y2="465" stroke="#4a7ff0" stroke-width="4"/><circle cx="224" cy="465" r="3.5" fill="#111"/>
+<line x1="270" y1="420" x2="270" y2="552" stroke="#d23a2f" stroke-width="4"/><rect x="266" y="416" width="8" height="8" fill="#111"/>
+<line x1="279" y1="364" x2="279" y2="435" stroke="#d23a2f" stroke-width="4"/><rect x="275" y="431" width="8" height="8" fill="#111"/>
+<rect x="311" y="531" width="10" height="10" fill="#111"/>
+<line x1="316" y1="536" x2="316" y2="480" stroke="#4a7ff0" stroke-width="4"/><circle cx="316" cy="480" r="3.5" fill="#111"/>
+<rect x="311" y="375" width="10" height="10" fill="#111"/>
+<line x1="316" y1="380" x2="316" y2="480" stroke="#4a7ff0" stroke-width="4"/><circle cx="316" cy="480" r="3.5" fill="#111"/>
+<line x1="362" y1="435" x2="362" y2="552" stroke="#d23a2f" stroke-width="4"/><rect x="358" y="431" width="8" height="8" fill="#111"/>
+<line x1="371" y1="364" x2="371" y2="420" stroke="#d23a2f" stroke-width="4"/><rect x="367" y="416" width="8" height="8" fill="#111"/>
+<rect x="403" y="531" width="10" height="10" fill="#111"/>
+<line x1="408" y1="536" x2="408" y2="450" stroke="#4a7ff0" stroke-width="4"/><circle cx="408" cy="450" r="3.5" fill="#111"/>
+<rect x="403" y="375" width="10" height="10" fill="#111"/>
+<line x1="408" y1="380" x2="408" y2="450" stroke="#4a7ff0" stroke-width="4"/><circle cx="408" cy="450" r="3.5" fill="#111"/>
+<rect x="490.4" y="531" width="10" height="10" fill="#111"/>
+<line x1="495.4" y1="536" x2="495.4" y2="570" stroke="#4a7ff0" stroke-width="4"/>
+<rect x="490.4" y="375" width="10" height="10" fill="#111"/>
+<line x1="495.4" y1="380" x2="495.4" y2="346" stroke="#4a7ff0" stroke-width="4"/>
+<line x1="541.4" y1="364" x2="541.4" y2="552" stroke="#d23a2f" stroke-width="4"/>
+<rect x="537.4" y="476" width="8" height="8" fill="#111"/>
+<rect x="582.4" y="531" width="10" height="10" fill="#111"/>
+<line x1="587.4" y1="536" x2="587.4" y2="495" stroke="#4a7ff0" stroke-width="4"/><circle cx="587.4" cy="495" r="3.5" fill="#111"/>
+<rect x="582.4" y="375" width="10" height="10" fill="#111"/>
+<line x1="587.4" y1="380" x2="587.4" y2="495" stroke="#4a7ff0" stroke-width="4"/><circle cx="587.4" cy="495" r="3.5" fill="#111"/>
+<line x1="20" y1="606" x2="42" y2="606" stroke="#3fae49" stroke-width="6"/>
+<text x="47" y="610" font-size="11">n-diff</text>
+<line x1="102" y1="606" x2="124" y2="606" stroke="#c8923f" stroke-width="6"/>
+<text x="129" y="610" font-size="11">p-diff</text>
+<line x1="184" y1="606" x2="206" y2="606" stroke="#d23a2f" stroke-width="6"/>
+<text x="211" y="610" font-size="11">poly</text>
+<line x1="252" y1="606" x2="274" y2="606" stroke="#4a7ff0" stroke-width="6"/>
+<text x="279" y="610" font-size="11">metal</text>
+<rect x="333" y="601" width="10" height="10" fill="#111"/>
+<text x="354" y="610" font-size="11">contact</text>
+</svg>

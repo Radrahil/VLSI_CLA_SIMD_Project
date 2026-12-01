@@ -1,0 +1,26 @@
+* dff hold sweep: D switches 1->0 at 5 ns + x; the clock edge is at 5 ns, schematic
+.global gnd
+.include ../spice/TSMC_180nm.txt
+.include ../spice/cells.sp
+.include ../spice/cla4.sp
+* dff under test
+.param x=-1.2000e-10
+Vdd vdd 0 1.8
+Vclk clk 0 PWL(0 0 9.7500e-10 0 1.0250e-09 1.8 3n 1.8 3.05n 0 4.9750e-09 0 5.0250e-09 1.8 7n 1.8 7.05n 0 9n 0)
+Vd d 0 PWL(0 1.8 {5n+x-25p} 1.8 {5n+x+25p} 0.0 9n 0.0)
+Xff d clk q vdd gnd dff
+Xld q l vdd gnd inv wn=0.9u wp=1.8u
+.tran 2p 8n
+.control
+echo "x (s) = time of the D change relative to the clock edge (negative = before). D goes 1 -> 0; captured Q is read at 6.9 ns. Hold: the boundary where the captured value changes."
+foreach xv -1.2000e-10 -1.1000e-10 -1.0000e-10 -9.0000e-11 -8.0000e-11 -7.0000e-11 -6.0000e-11 -5.0000e-11 -4.0000e-11 -3.0000e-11 -2.0000e-11 -1.0000e-11 0.0000e+00 1.0000e-11 2.0000e-11 3.0000e-11 4.0000e-11 5.0000e-11 6.0000e-11
+  alterparam x = $xv
+  reset
+  run
+  meas tran q_after FIND v(q) AT=6.9n
+  let captured = q_after gt 0.9
+  echo "x = $xv   captured Q = $&captured"
+end
+quit
+.endc
+.end

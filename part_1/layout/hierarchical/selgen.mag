@@ -1,0 +1,80 @@
+magic
+tech scmos
+timestamp 1795890559
+<< checkpaint >>
+rect -67 147 247 287
+rect -46 109 247 147
+rect -67 99 247 109
+rect -67 -31 303 99
+rect -36 -40 303 -31
+rect -36 -58 290 -40
+rect -36 -67 264 -58
+<< metal1 >>
+rect 0 219 180 220
+rect 0 214 148 219
+rect 153 214 180 219
+rect 21 112 31 214
+rect 85 211 95 214
+rect 148 172 158 214
+rect 0 41 180 42
+rect 0 36 157 41
+rect 162 36 180 41
+<< metal2 >>
+rect 180 27 236 32
+rect 162 18 210 23
+rect 45 9 62 14
+rect 121 9 166 14
+rect 171 9 223 14
+rect 36 0 95 5
+rect 109 0 138 5
+rect 153 0 197 5
+<< m3contact >>
+rect 116 130 121 135
+rect 95 121 100 126
+rect 104 112 109 117
+rect 175 91 180 96
+rect 166 82 171 87
+rect 31 71 36 76
+rect 40 62 45 67
+rect 175 27 180 32
+rect 157 18 162 23
+rect 40 9 45 14
+rect 116 9 121 14
+rect 166 9 171 14
+rect 31 0 36 5
+rect 95 0 100 5
+rect 104 0 109 5
+rect 148 0 153 5
+<< m123contact >>
+rect 148 214 153 219
+rect 157 36 162 41
+<< metal3 >>
+rect 31 5 36 71
+rect 40 14 45 62
+rect 95 5 100 121
+rect 104 5 109 112
+rect 116 14 121 130
+rect 148 5 153 214
+rect 157 23 162 36
+rect 166 14 171 82
+rect 175 32 180 91
+use inv_x3  iv
+timestamp 1795890556
+transform 1 0 137 0 1 36
+box -10 0 43 139
+use inv  mi
+timestamp 1795890556
+transform 1 0 10 0 1 36
+box -10 0 43 79
+use nand2_x3  nd
+timestamp 1795890557
+transform 1 0 69 0 1 36
+box -10 0 52 178
+<< labels >>
+rlabel m3contact 104 0 107 5 0 cout0
+rlabel m3contact 40 9 43 14 0 mode
+rlabel m3contact 175 27 178 32 0 sel
+rlabel m3contact 116 9 119 14 0 selb
+rlabel m3contact 148 0 151 5 0 vdd
+rlabel m3contact 157 18 160 23 0 gnd
+<< end >>

@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="714" viewBox="0 0 620.0 714.0" font-family="Helvetica,Arial,sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="6" y="20" font-size="15" font-weight="bold">Rahil_Prakash_2025112011-Q5-layout-nand2</text>
+<g fill="#c8c87a" fill-opacity="0.35" stroke="#8f8f3a" stroke-width="0.90">
+<rect x="199.00" y="58.00" width="222.00" height="240.00"/>
+</g>
+<g fill="#3fae49" fill-opacity="0.85">
+<rect x="265.00" y="460.00" width="18.00" height="120.00"/>
+<rect x="295.00" y="460.00" width="42.00" height="120.00"/>
+<rect x="349.00" y="460.00" width="6.00" height="120.00"/>
+</g>
+<g fill="#b5813a" fill-opacity="0.85">
+<rect x="265.00" y="142.00" width="18.00" height="120.00"/>
+<rect x="295.00" y="142.00" width="6.00" height="120.00"/>
+<rect x="331.00" y="142.00" width="6.00" height="120.00"/>
+<rect x="349.00" y="142.00" width="6.00" height="120.00"/>
+</g>
+<g fill="#2c7a33" fill-opacity="0.95">
+<rect x="283.00" y="460.00" width="12.00" height="120.00"/>
+<rect x="337.00" y="460.00" width="12.00" height="120.00"/>
+</g>
+<g fill="#7d5626" fill-opacity="0.95">
+<rect x="283.00" y="142.00" width="12.00" height="120.00"/>
+<rect x="337.00" y="142.00" width="12.00" height="120.00"/>
+</g>
+<g fill="#d23a2f" fill-opacity="0.85">
+<rect x="283.00" y="124.00" width="12.00" height="18.00"/>
+<rect x="337.00" y="124.00" width="12.00" height="18.00"/>
+<rect x="283.00" y="262.00" width="12.00" height="138.00"/>
+<rect x="337.00" y="262.00" width="12.00" height="84.00"/>
+<rect x="283.00" y="430.00" width="12.00" height="30.00"/>
+<rect x="337.00" y="376.00" width="12.00" height="84.00"/>
+<rect x="283.00" y="580.00" width="12.00" height="18.00"/>
+<rect x="337.00" y="580.00" width="12.00" height="18.00"/>
+</g>
+<g fill="#4a7ff0" fill-opacity="0.45">
+<rect x="229.00" y="76.00" width="216.00" height="6.00"/>
+<rect x="229.00" y="82.00" width="18.00" height="24.00"/>
+<rect x="271.00" y="82.00" width="174.00" height="24.00"/>
+<rect x="229.00" y="106.00" width="216.00" height="6.00"/>
+<rect x="301.00" y="112.00" width="30.00" height="30.00"/>
+<rect x="235.00" y="262.00" width="30.00" height="30.00"/>
+<rect x="355.00" y="262.00" width="30.00" height="30.00"/>
+<rect x="235.00" y="322.00" width="30.00" height="138.00"/>
+<rect x="355.00" y="580.00" width="30.00" height="30.00"/>
+<rect x="175.00" y="610.00" width="216.00" height="6.00"/>
+<rect x="175.00" y="616.00" width="72.00" height="24.00"/>
+<rect x="271.00" y="616.00" width="120.00" height="24.00"/>
+<rect x="175.00" y="640.00" width="216.00" height="6.00"/>
+</g>
+<g fill="#b05ee8" fill-opacity="0.45">
+<rect x="265.00" y="292.00" width="90.00" height="30.00"/>
+</g>
+<g fill="#3fae49" fill-opacity="1.0" stroke="#000" stroke-width="0.90">
+<rect x="235.00" y="460.00" width="30.00" height="120.00"/>
+<path d="M235.00 460.00L265.00 580.00M235.00 580.00L265.00 460.00" stroke="#000" stroke-width="0.72" fill="none"/>
+<rect x="355.00" y="460.00" width="30.00" height="120.00"/>
+<path d="M355.00 460.00L385.00 580.00M355.00 580.00L385.00 460.00" stroke="#000" stroke-width="0.72" fill="none"/>
+</g>
+<g fill="#b5813a" fill-opacity="1.0" stroke="#000" stroke-width="0.90">
+<rect x="235.00" y="142.00" width="30.00" height="120.00"/>
+<path d="M235.00 142.00L265.00 262.00M235.00 262.00L265.00 142.00" stroke="#000" stroke-width="0.72" fill="none"/>
+<rect x="301.00" y="142.00" width="30.00" height="120.00"/>
+<path d="M301.00 142.00L331.00 262.00M301.00 262.00L331.00 142.00" stroke="#000" stroke-width="0.72" fill="none"/>
+<rect x="355.00" y="142.00" width="30.00" height="120.00"/>
+<path d="M355.00 142.00L385.00 262.00M355.00 262.00L385.00 142.00" stroke="#000" stroke-width="0.72" fill="none"/>
+</g>
+<g fill="#e3a2c4" fill-opacity="1.0" stroke="#000" stroke-width="0.90">
+<rect x="247.00" y="616.00" width="24.00" height="24.00"/>
+<path d="M247.00 616.00L271.00 640.00M247.00 640.00L271.00 616.00" stroke="#000" stroke-width="0.72" fill="none"/>
+</g>
+<g fill="#a8d8a0" fill-opacity="1.0" stroke="#000" stroke-width="0.90">
+<rect x="247.00" y="82.00" width="24.00" height="24.00"/>
+<path d="M247.00 82.00L271.00 106.00M247.00 106.00L271.00 82.00" stroke="#000" stroke-width="0.72" fill="none"/>
+</g>
+<g fill="#7c5fd0" fill-opacity="1.0" stroke="#000" stroke-width="0.90">
+<rect x="235.00" y="292.00" width="30.00" height="30.00"/>
+<path d="M235.00 292.00L265.00 322.00M235.00 322.00L265.00 292.00" stroke="#000" stroke-width="0.72" fill="none"/>
+<rect x="355.00" y="292.00" width="30.00" height="30.00"/>
+<path d="M355.00 292.00L385.00 322.00M355.00 322.00L385.00 292.00" stroke="#000" stroke-width="0.72" fill="none"/>
+</g>
+<g fill="#d23a2f" fill-opacity="1.0" stroke="#000" stroke-width="0.90">
+<rect x="325.00" y="346.00" width="30.00" height="30.00"/>
+<path d="M325.00 346.00L355.00 376.00M325.00 376.00L355.00 346.00" stroke="#000" stroke-width="0.72" fill="none"/>
+<rect x="283.00" y="400.00" width="30.00" height="30.00"/>
+<path d="M283.00 400.00L313.00 430.00M283.00 430.00L313.00 400.00" stroke="#000" stroke-width="0.72" fill="none"/>
+</g>
+<text x="175.0" y="609.0" font-size="14.0" fill="#000" stroke="#fff" stroke-width="2.5" paint-order="stroke">gnd</text>
+<text x="409.0" y="75.0" font-size="14.0" fill="#000" stroke="#fff" stroke-width="2.5" paint-order="stroke">vdd</text>
+<text x="283.0" y="399.0" font-size="14.0" fill="#000" stroke="#fff" stroke-width="2.5" paint-order="stroke">a</text>
+<text x="325.0" y="345.0" font-size="14.0" fill="#000" stroke="#fff" stroke-width="2.5" paint-order="stroke">b</text>
+<text x="235.0" y="291.0" font-size="14.0" fill="#000" stroke="#fff" stroke-width="2.5" paint-order="stroke">y</text>
+<rect x="8" y="681.0" width="133.3" height="4" fill="#000"/><text x="145.3" y="686.0" font-size="11">2 µm</text>
+<rect x="193.33333333333331" y="676.0" width="12" height="12" fill="#c8c87a" fill-opacity="0.6" stroke="#555" stroke-width="0.5"/><text x="209.33333333333331" y="686.0" font-size="11">n-well</text>
+<rect x="257.3333333333333" y="676.0" width="12" height="12" fill="#3fae49" fill-opacity="0.85" stroke="#555" stroke-width="0.5"/><text x="273.3333333333333" y="686.0" font-size="11">n-diff</text>
+<rect x="321.3333333333333" y="676.0" width="12" height="12" fill="#b5813a" fill-opacity="0.85" stroke="#555" stroke-width="0.5"/><text x="337.3333333333333" y="686.0" font-size="11">p-diff</text>
+<rect x="385.3333333333333" y="676.0" width="12" height="12" fill="#d23a2f" fill-opacity="0.85" stroke="#555" stroke-width="0.5"/><text x="401.3333333333333" y="686.0" font-size="11">poly</text>
+<rect x="435.3333333333333" y="676.0" width="12" height="12" fill="#4a7ff0" fill-opacity="0.6" stroke="#555" stroke-width="0.5"/><text x="451.3333333333333" y="686.0" font-size="11">metal1</text>
+<rect x="499.3333333333333" y="676.0" width="12" height="12" fill="#b05ee8" fill-opacity="0.6" stroke="#555" stroke-width="0.5"/><text x="515.3333333333333" y="686.0" font-size="11">metal2</text>
+<rect x="8" y="694.0" width="12" height="12" fill="#28c9d6" fill-opacity="0.6" stroke="#555" stroke-width="0.5"/><text x="24" y="704.0" font-size="11">metal3</text>
+<rect x="72" y="694.0" width="12" height="12" fill="#e0a800" fill-opacity="0.6" stroke="#555" stroke-width="0.5"/><text x="88" y="704.0" font-size="11">metal4</text>
+<rect x="136" y="694.0" width="12" height="12" fill="#e8507a" fill-opacity="0.6" stroke="#555" stroke-width="0.5"/><text x="152" y="704.0" font-size="11">metal5</text>
+<rect x="200" y="694.0" width="12" height="12" fill="#7c5fd0" fill-opacity="1.0" stroke="#555" stroke-width="0.5"/><text x="216" y="704.0" font-size="11">contact / via</text>
+</svg>

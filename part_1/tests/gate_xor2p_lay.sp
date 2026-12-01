@@ -1,0 +1,90 @@
+* xor2p: every single-input toggle, post-layout
+.global gnd
+.include ../spice/TSMC_180nm.txt
+.include ../spice/cells.sp
+.include ../spice/cla4.sp
+.include ../layout/flat/xor2p_ext.sp
+Vdd vdd 0 1.8
+Va a 0 PWL(0.00000000e+00 0.0 1.50000000e-09 0.0 1.60000000e-09 1.8 3.00000000e-09 1.8 3.10000000e-09 0.0 4.50000000e-09 0.0 4.60000000e-09 0.0 6.00000000e-09 0.0 6.10000000e-09 0.0 7.50000000e-09 0.0 7.60000000e-09 1.8 9.00000000e-09 1.8 9.10000000e-09 0.0 1.05000000e-08 0.0 1.06000000e-08 0.0 1.20000000e-08 0.0 1.21000000e-08 1.8 1.35000000e-08 1.8 1.36000000e-08 0.0 1.50000000e-08 0.0 1.51000000e-08 1.8 1.65000000e-08 1.8 1.66000000e-08 1.8 1.80000000e-08 1.8 1.81000000e-08 1.8 1.95000000e-08 1.8 1.96000000e-08 0.0 2.10000000e-08 0.0 2.11000000e-08 1.8 2.25000000e-08 1.8 2.26000000e-08 1.8 2.40000000e-08 1.8 2.41000000e-08 0.0)
+Vb b 0 PWL(0.00000000e+00 0.0 1.50000000e-09 0.0 1.60000000e-09 0.0 3.00000000e-09 0.0 3.10000000e-09 0.0 4.50000000e-09 0.0 4.60000000e-09 1.8 6.00000000e-09 1.8 6.10000000e-09 1.8 7.50000000e-09 1.8 7.60000000e-09 1.8 9.00000000e-09 1.8 9.10000000e-09 1.8 1.05000000e-08 1.8 1.06000000e-08 0.0 1.20000000e-08 0.0 1.21000000e-08 0.0 1.35000000e-08 0.0 1.36000000e-08 0.0 1.50000000e-08 0.0 1.51000000e-08 0.0 1.65000000e-08 0.0 1.66000000e-08 1.8 1.80000000e-08 1.8 1.81000000e-08 1.8 1.95000000e-08 1.8 1.96000000e-08 1.8 2.10000000e-08 1.8 2.11000000e-08 1.8 2.25000000e-08 1.8 2.26000000e-08 0.0 2.40000000e-08 0.0 2.41000000e-08 0.0)
+Xdut a b y vdd gnd xor2p_ext
+Xld y ld vdd gnd inv wn=0.9u wp=1.8u
+Vexp_y exp_y 0 PWL(0.000000e+00 0 2.250000e-09 0 2.270000e-09 1.8 3.750000e-09 1.8 3.770000e-09 0 5.250000e-09 0 5.270000e-09 1.8 6.750000e-09 1.8 6.770000e-09 1.8 8.250000e-09 1.8 8.270000e-09 0 9.750000e-09 0 9.770000e-09 1.8 1.125000e-08 1.8 1.127000e-08 0 1.275000e-08 0 1.277000e-08 1.8 1.425000e-08 1.8 1.427000e-08 0 1.575000e-08 0 1.577000e-08 1.8 1.725000e-08 1.8 1.727000e-08 0 1.875000e-08 0 1.877000e-08 0 2.025000e-08 0 2.027000e-08 1.8 2.175000e-08 1.8 2.177000e-08 0 2.325000e-08 0 2.327000e-08 1.8 2.475000e-08 1.8 2.477000e-08 0)
+Vstb strobe 0 PWL(0.000000e+00 0 1.429000e-09 0 1.430000e-09 1.8 1.470000e-09 1.8 1.471000e-09 0 2.929000e-09 0 2.930000e-09 1.8 2.970000e-09 1.8 2.971000e-09 0 4.429000e-09 0 4.430000e-09 1.8 4.470000e-09 1.8 4.471000e-09 0 5.929000e-09 0 5.930000e-09 1.8 5.970000e-09 1.8 5.971000e-09 0 7.429000e-09 0 7.430000e-09 1.8 7.470000e-09 1.8 7.471000e-09 0 8.929000e-09 0 8.930000e-09 1.8 8.970000e-09 1.8 8.971000e-09 0 1.042900e-08 0 1.043000e-08 1.8 1.047000e-08 1.8 1.047100e-08 0 1.192900e-08 0 1.193000e-08 1.8 1.197000e-08 1.8 1.197100e-08 0 1.342900e-08 0 1.343000e-08 1.8 1.347000e-08 1.8 1.347100e-08 0 1.492900e-08 0 1.493000e-08 1.8 1.497000e-08 1.8 1.497100e-08 0 1.642900e-08 0 1.643000e-08 1.8 1.647000e-08 1.8 1.647100e-08 0 1.792900e-08 0 1.793000e-08 1.8 1.797000e-08 1.8 1.797100e-08 0 1.942900e-08 0 1.943000e-08 1.8 1.947000e-08 1.8 1.947100e-08 0 2.092900e-08 0 2.093000e-08 1.8 2.097000e-08 1.8 2.097100e-08 0 2.242900e-08 0 2.243000e-08 1.8 2.247000e-08 1.8 2.247100e-08 0 2.392900e-08 0 2.393000e-08 1.8 2.397000e-08 1.8 2.397100e-08 0 2.542900e-08 0 2.543000e-08 1.8 2.547000e-08 1.8 2.547100e-08 0)
+.tran 2p 2.55000e-08
+.control
+run
+let nbad = 0
+let e_y = (v(strobe) gt 0.9) * abs((v(y) gt 0.9) - (v(exp_y) gt 0.9))
+if vecmax(e_y) > 0
+  echo "MISMATCH on y"
+  let nbad = nbad + 1
+end
+if nbad > 0
+  echo "RESULT: FAIL ($&nbad outputs wrong at some sample)"
+else
+  echo "RESULT: PASS (every output matches at every sample)"
+end
+let tplh = 0
+let tphl = 0
+meas tran d1 TRIG v(a) VAL=0.9 TD=1.4500e-09 RISE=1 TARG v(y) VAL=0.9 TD=1.4500e-09 RISE=1
+if d1 > tplh
+  let tplh = d1
+end
+meas tran d2 TRIG v(a) VAL=0.9 TD=2.9500e-09 FALL=1 TARG v(y) VAL=0.9 TD=2.9500e-09 FALL=1
+if d2 > tphl
+  let tphl = d2
+end
+meas tran d3 TRIG v(b) VAL=0.9 TD=4.4500e-09 RISE=1 TARG v(y) VAL=0.9 TD=4.4500e-09 RISE=1
+if d3 > tplh
+  let tplh = d3
+end
+meas tran d5 TRIG v(a) VAL=0.9 TD=7.4500e-09 RISE=1 TARG v(y) VAL=0.9 TD=7.4500e-09 FALL=1
+if d5 > tphl
+  let tphl = d5
+end
+meas tran d6 TRIG v(a) VAL=0.9 TD=8.9500e-09 FALL=1 TARG v(y) VAL=0.9 TD=8.9500e-09 RISE=1
+if d6 > tplh
+  let tplh = d6
+end
+meas tran d7 TRIG v(b) VAL=0.9 TD=1.0450e-08 FALL=1 TARG v(y) VAL=0.9 TD=1.0450e-08 FALL=1
+if d7 > tphl
+  let tphl = d7
+end
+meas tran d8 TRIG v(a) VAL=0.9 TD=1.1950e-08 RISE=1 TARG v(y) VAL=0.9 TD=1.1950e-08 RISE=1
+if d8 > tplh
+  let tplh = d8
+end
+meas tran d9 TRIG v(a) VAL=0.9 TD=1.3450e-08 FALL=1 TARG v(y) VAL=0.9 TD=1.3450e-08 FALL=1
+if d9 > tphl
+  let tphl = d9
+end
+meas tran d10 TRIG v(a) VAL=0.9 TD=1.4950e-08 RISE=1 TARG v(y) VAL=0.9 TD=1.4950e-08 RISE=1
+if d10 > tplh
+  let tplh = d10
+end
+meas tran d11 TRIG v(b) VAL=0.9 TD=1.6450e-08 RISE=1 TARG v(y) VAL=0.9 TD=1.6450e-08 FALL=1
+if d11 > tphl
+  let tphl = d11
+end
+meas tran d13 TRIG v(a) VAL=0.9 TD=1.9450e-08 FALL=1 TARG v(y) VAL=0.9 TD=1.9450e-08 RISE=1
+if d13 > tplh
+  let tplh = d13
+end
+meas tran d14 TRIG v(a) VAL=0.9 TD=2.0950e-08 RISE=1 TARG v(y) VAL=0.9 TD=2.0950e-08 FALL=1
+if d14 > tphl
+  let tphl = d14
+end
+meas tran d15 TRIG v(b) VAL=0.9 TD=2.2450e-08 FALL=1 TARG v(y) VAL=0.9 TD=2.2450e-08 RISE=1
+if d15 > tplh
+  let tplh = d15
+end
+meas tran d16 TRIG v(a) VAL=0.9 TD=2.3950e-08 FALL=1 TARG v(y) VAL=0.9 TD=2.3950e-08 FALL=1
+if d16 > tphl
+  let tphl = d16
+end
+echo "worst tpLH and tpHL over all single-input toggles (s):"
+print tplh tphl
+quit
+.endc
+.end
