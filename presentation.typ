@@ -556,7 +556,7 @@
 
 #slide(composer: (1.7fr, 1fr))[
   #tiny[
-    Also built *hierarchically* (Magic subcells: leaf cells → blocks → `cla4` → circuit, wired in metal3/4/5; `part_1/layout/hierarchical/`). Both are DRC clean and LVS-matched.
+    Also built *hierarchically* (Magic subcells: leaf cells → blocks → `cla4` → circuit, wired in metal3/4/5; `part_1/layout/hier/`). Both are DRC clean and LVS-matched.
     #table(
       columns: (1.5fr, 1fr, 1fr, auto),
       [Post-layout], [Flat (submitted)], [Hierarchical], [Hier. vs flat],
@@ -848,47 +848,50 @@
       columns: (auto, auto, 1fr),
       [File], [Module], [Role],
       [`p_and_g.sv`], [`p_and_g`], [propagate and generate signals, $p_i$ and $g_i$],
-      [`cla.sv`], [`cla`, `cla4_core`], [carry look-ahead logic],
+      [`cla.sv`], [`cla`], [carry look-ahead logic],
       [`sum.sv`], [`sum_gen`], [sum bits, $s_i = p_i plus.o c_i$],
       [`dflop.sv`], [`dflop`], [parameterised-width D register (used at several widths)],
-      [`fourBitCLA.sv`], [`fourBitCLA`], [4-bit CLA adder],
-      [`simd.sv`], [`simd`], [8-bit SIMD adder built from two 4-bit CLAs],
-      [`top.sv`], [`top`], [board wrapper: clock and pin-level ports for the Urbana],
+      [`fourBitCLA.sv`], [`fourBitCLA`], [Part I: 4-bit CLA with registered inputs and outputs],
+      [`simd.sv`], [`cla4_core`, `simd`], [Part II: carry-select SIMD adder from three 4-bit CLAs, select generator and muxes],
+      [`top.sv`], [`top`], [board wrapper: switches, buttons, LEDs, carry-in square wave, Pmod scope probes],
     )
   ]
 ]
 
-== SIMD carry gating: the one idea that matters
+== SIMD adder in Verilog: carry-select, as in Part II
 
-#slide(composer: (1.15fr, 1fr))[
-  #v(0.6em)
+#slide(composer: (1.05fr, 1fr))[
   #grid(
-    columns: (1fr, 0.5fr, 1fr),
-    align: horizon + center,
-    column-gutter: 6pt,
-    node[CLA#sub[0] \ #small[$a[3:0], b[3:0]$]], [#text(size: 0.9em)[$C_"out0"$] \ #arrow],
-    node[CLA#sub[1] \ #small[$a[7:4], b[7:4]$]],
+    columns: (1fr, 1fr),
+    row-gutter: 6pt, column-gutter: 6pt,
+    node[`lo` \ #small[bits 3:0, carry in `cin`]], node[`hi0` \ #small[bits 7:4, carry in 0]],
+    node(fill: rgb("#fbeed8"))[select generator \ #small[`sel = cout0 & ~SIMD_MODE`]], node[`hi1` \ #small[bits 7:4, carry in 1]],
   )
   #v(0.3em)
-  #align(center)[#node(fill: rgb("#fbeed8"))[carry gate: $C_"in1" = C_"out0" dot overline("SIMD_MODE")$]]
-  #v(0.5em)
-  #small[`SIMD_MODE = 0` passes the carry (8-bit add). `SIMD_MODE = 1` blocks it (two 4-bit adds).]
-][
-  *Example:* `0x0F + 0x01`
+  #align(center)[#node(fill: rgb("#fbeed8"))[5 × 2:1 mux: `sum1`, `cout1` = `sel` ? `hi1` : `hi0`]]
   #v(0.3em)
-  #table(
-    columns: (auto, 1fr),
-    [Mode], [Result],
-    [`SIMD_MODE = 0`], [`0x10` (carry ripples into the upper nibble)],
-    [`SIMD_MODE = 1`], [`0x00` (low nibble wraps, upper nibble unaffected)],
-  )
-  #v(0.4em)
-  #small[This pair of cases proves the gate works in both directions.]
-
-  #speaker-note[
-    In dual mode the low nibble 0xF + 0x1 gives 0x0 with a carry out, but the carry is not allowed
-    into CLA1, so the upper nibble stays 0x0 + 0x0.
+  #tiny[
+    - The same structure as the transistor-level adder of Part II: both upper results exist before `cout0` arrives
+    - `SIMD_MODE = 0`: `sel` follows the low carry (8-bit add). `SIMD_MODE = 1`: `sel = 0`, the upper half adds with carry in 0
+    - The three `cla4_core` instances carry `keep_hierarchy`, so synthesis keeps them as three separate adders
   ]
+][
+  #text(size: 0.62em)[
+    ```systemverilog
+    cla4_core lo  (.a(a_q[3:0]), .b(b_q[3:0]),
+                   .cin(cin_q), .s(s0),   .cout(co0));
+    cla4_core hi0 (.a(a_q[7:4]), .b(b_q[7:4]),
+                   .cin(1'b0),  .s(s1_0), .cout(co1_0));
+    cla4_core hi1 (.a(a_q[7:4]), .b(b_q[7:4]),
+                   .cin(1'b1),  .s(s1_1), .cout(co1_1));
+
+    assign sel = co0 & ~mode_q;   // select generator
+    assign s1  = sel ? s1_1  : s1_0;
+    assign co1 = sel ? co1_1 : co1_0;
+    ```
+  ]
+  #v(0.2em)
+  *Example* `0x0F + 0x01`: mode 0 gives `0x10`; mode 1 gives `0x00` (the low carry is not selected).
 ]
 
 // ================================================================ 3
@@ -897,21 +900,18 @@
 == Test strategy
 
 #slide[
-  - *Exhaustive testbenches*: `tb_fourBitCLA.sv` and `tb_simd.sv`, covering every case that can occur in normal operation
-  - 4-bit CLA: all $2^9 = 512$ combinations of $a, b, c_"in"$
-  - SIMD adder: every operand pair in *both* modes, so the carry gate is exercised each way
-  - Each result is checked against the expected sum (self checking)
-  - Waveforms dumped to VCD (`fourBitCLA.vcd`, `simd.vcd`) for inspection
-
-  #v(0.4em)
-  #small[Total vector counts: $2^17 + 2^9$]
+  - *Self-checking exhaustive testbenches*; every result is compared with a reference model delayed by the two register stages
+  - `tb_fourBitCLA.sv`: all $2^9 = 512$ combinations of $a, b, c_"in"$
+  - `tb_simd.sv`: 8 directed vectors first (`0x0F + 0x01`, `0xFF + 0x01`, `0xFF + 0x00` with `cin` = 1, `0x88 + 0x88`, each in both modes; these are the waveform below), then both modes × both carry-ins × all 256 × 256 operand pairs = $2^18 = 262 thin 144$ vectors: *0 errors*
+  - `tb_top.sv`: the board wrapper as the oscilloscope sees it ($A = "0xFF"$, $B = "0x00"$, square-wave carry-in): $S_3$, $C_"out0"$, $S_7$, $C_"out1"$ follow the carry two clock cycles later in mode 0; in mode 1 $S_7$ stays 1 and $C_"out1"$ stays 0; the button logic and LEDs: *0 errors*
+  - Waveforms dumped to VCD for inspection
 ]
 
 == Behavioural simulation
 
 #slide[
   #shot("figs/cla_behav.png", [4-bit CLA, behavioural simulation])
-  #shot("figs/simd_behav.png", [SIMD adder, both modes])
+  #shot("figs/simd_behav.png", [SIMD adder, carry-select: the same operands in mode 0 (to 150 ns) and mode 1 (150–270 ns); `label`, `result` = {`cout1`, `sum1`, `sum0`} and `expected` are aligned with the outputs])
 ]
 
 == Post-synthesis functional simulation
@@ -923,7 +923,7 @@
   - Checks that *synthesis preserved the function*, not just that the RTL was right
   - Same exhaustive vectors, same expected results
 
-  #shot("figs/simd_postsynth.png", [post-synthesis functional simulation])
+  #shot("figs/simd_postsynth.png", [post-synthesis functional simulation: same vectors, same results, 0 errors])
 ]
 
 // ================================================================ 4
@@ -960,10 +960,10 @@
     #table(
       columns: (auto, 1fr, auto),
       [Resource], [Expected], [Vivado reported],
-      [Flip-flops], [one per `dflop` bit (input and output registers)], [27],
-      [LUTs], [small: CLA logic plus the carry gate], [16],
+      [Flip-flops], [adders: 28 (SIMD) + 14 (CLA) register bits; wrapper: about 60 (button sampling, square-wave counter, mode bits)], [100],
+      [LUTs], [three small CLAs, the 5 muxes with the select generator, the Part I CLA, wrapper counters], [48],
       [Block RAM / DSP], [none, pure logic], [0],
-      [Bonded IOBs], [one per top-level port used], [52],
+      [Bonded IOBs], [1 clock + 16 switches + 3 buttons + 16 LEDs + 12 Pmod + 24 seven-segment = 72], [72],
     )
   ]
   #v(0.3em)
@@ -974,22 +974,22 @@
 
 #slide(composer: (1fr, 1.2fr))[
   - Pins from the *Urbana master XDC* (V2I1); only the pins used are kept, ports renamed to match `top.sv`
-  - `IOSTANDARD` from the master file: *LVCMOS25* (switches, button, 7-segment), *LVCMOS33* (clock, LEDs)
-  - Files: `simd_urbana.xdc`, `clock.xdc`
-  - Config: `CFGBVS VCCO`, 3.3 V, SPI x4, unused pins pulled down, compressed bitstream
+  - `IOSTANDARD` from the master file: *LVCMOS25* (switches, buttons, 7-segment), *LVCMOS33* (clock, LEDs, Pmod)
+  - Pmod probe pins: `SLEW FAST`, `DRIVE 12` for clean edges on the scope. `JA2`/`JB2` unused (the master XDC gives them the same package pins)
+  - File: `simd_urbana.xdc`. Config: `CFGBVS VCCO`, 3.3 V, SPI x4, unused pins pulled down, compressed bitstream
 ][
-  #text(size: 0.68em)[
+  #text(size: 0.62em)[
     ```tcl
-    # a[7:0] -> SW0..SW7
-    set_property -dict {PACKAGE_PIN G1 IOSTANDARD LVCMOS25} [get_ports {a[0]}]
-    set_property -dict {PACKAGE_PIN F2 IOSTANDARD LVCMOS25} [get_ports {a[1]}]
+    # Switches: SW7..SW0 = A[7:0], SW15..SW8 = B[7:0]
+    set_property -dict {PACKAGE_PIN G1 IOSTANDARD LVCMOS25} [get_ports {sw[0]}]
     ...
-    # SIMD_MODE -> BTN0
-    set_property -dict {PACKAGE_PIN J2 IOSTANDARD LVCMOS25} [get_ports SIMD_MODE]
-
-    # sum0[3:0] -> LED0..LED3, cout0 -> LED4
-    set_property -dict {PACKAGE_PIN C13 IOSTANDARD LVCMOS33} [get_ports {sum0[0]}]
+    # Buttons: BTN0 = SIMD_MODE, BTN1 = carry-in source, BTN2 = rate
+    set_property -dict {PACKAGE_PIN J2 IOSTANDARD LVCMOS25} [get_ports {btn[0]}]
     ...
+    # Pmod JA: SIMD adder probes
+    set_property -dict {PACKAGE_PIN F14 IOSTANDARD LVCMOS33} [get_ports ja_trig]
+    ...
+    set_property -dict {SLEW FAST DRIVE 12} [get_ports {ja_* jb_*}]
     ```
   ]
 ]
@@ -1013,64 +1013,92 @@
     create_clock -period 10.000 -name gclk [get_ports clk]
     ```
   ]
-  #small[Timing result: WNS 5.64 ns]
+  #small[Timing result (routed): WNS = +5.413 ns, WHS = +0.166 ns: all constraints met, 0 routing errors. On-chip power 0.111 W (0.039 W dynamic).]
 ]
 
 == Port mapping on the board
 
 #slide[
-  #small[
+  #tiny[
     #table(
-      columns: (auto, auto, 1fr, auto),
-      [Signal], [Board resource], [Package pins], [`IOSTANDARD`],
-      [`clk`], [100 MHz oscillator], [`N15`], [LVCMOS33],
-      [`a[7:0]`], [`SW0`–`SW7`], [`G1 F2 F1 E2 E1 D2 D1 C2`], [LVCMOS25],
-      [`b[7:0]`], [`SW8`–`SW15`], [`B2 A4 A5 A6 C7 A7 B7 A8`], [LVCMOS25],
-      [`SIMD_MODE`], [`BTN0`], [`J2`], [LVCMOS25],
-      [`sum0[3:0]`, `cout0`], [`LED0`–`LED3`, `LED4`], [`C13 C14 D14 D15`, `D16`], [LVCMOS33],
-      [`sum1[3:0]`, `cout1`], [`LED8`–`LED11`, `LED12`], [`C17 B18 A17 B17`, `C18`], [LVCMOS33],
+      columns: (auto, auto, 1fr),
+      [Signal], [Board resource], [Use],
+      [`clk`], [100 MHz oscillator (`N15`)], [all registers],
+      [$A[7:0]$, $B[7:0]$], [`SW7`–`SW0`, `SW15`–`SW8`], [operands of the SIMD adder; the Part I CLA uses $A[3:0]$, $B[3:0]$],
+      [`SIMD_MODE`], [`BTN0` (press to toggle), `LED15`], [mode],
+      [carry-in source], [`BTN1` (0 → 1 → square wave), `LED13`/`LED14`], [static carry for the LEDs, square wave for the scope],
+      [square-wave rate], [`BTN2` (1 MHz / 1 Hz), `LED5`], [fast for timing on the scope, slow to watch the LEDs],
+      [`sum0`, `cout0`, `sum1`, `cout1`], [`LED3`–`LED0`, `LED4`, `LED11`–`LED8`, `LED12`], [SIMD adder result],
+      [`trig`, `cin`, $S_3$, $C_"out0"$, $S_7$, $C_"out1"$], [Pmod `JA`], [scope probes, SIMD adder],
+      [$S_0$–$S_3$, $C_"out"$, `SIMD_MODE`], [Pmod `JB`], [scope probes, Part I CLA],
     )
-  ]
-  #v(0.2em)
-  #small[
-    Both on-board 7-segment displays (`D0_*`, `D1_*`, active low) are also constrained. There is no `cin` pin: the carry into CLA#sub[0] is not exposed on the board.
   ]
 ]
 
 == Reading the result off the board
 
 #slide[
-  #small[Example `0x0F + 0x01`: `SW0`–`SW3` and `SW8` up. `LED4` shows the carry out of the low nibble in both modes.]
+  #small[Example `0x0F + 0x01`, carry-in 0: `SW0`–`SW3` and `SW8` up. `LED4` shows the carry out of the low nibble in both modes.]
   #v(0.2em)
-  *`SIMD_MODE = 0`* (`BTN0` released): the carry enters CLA#sub[1], so `LED8` lights; the 8-bit result is `0x10`
+  *`SIMD_MODE = 0`* (`LED15` off): `sel` picks the carry-in-1 result, so `LED8` lights; the 8-bit result is `0x10`
   #led-row((4, 8))
   #v(0.5em)
-  *`SIMD_MODE = 1`* (`BTN0` pressed): the carry is blocked, so `LED8` stays off; the upper nibble is `0x0`
-  #led-row((4,))
+  *`SIMD_MODE = 1`* (`LED15` on): `sel = 0`, so `LED8` stays off; the upper nibble is `0x0`
+  #led-row((4, 15))
   #v(0.3em)
 ]
 
 // ================================================================ 5
-// = Part III: Hardware validation
-//
-// == Test scenarios on the board
-//
-// #slide[
-//   #todo[edit to match what you actually ran]
-//
-//   - *Worst-case carry*: `A = 1111`, `B = 0000`, toggle `cin`; the carry ripples through every bit
-//   - *Mode switch*: `0x0F + 0x01` (`SW0`–`SW3`, `SW8`) with `BTN0` released and pressed; `LED8` (upper nibble) turns off when the carry is blocked
-//   - *Spot checks across the range*: #todo[which operand pairs]
-//   - *Probes*: #todo[which signals on which scope channels, trigger source]
-// ]
-//
-// == Oscilloscope results
-//
-// #slide(composer: (1fr, 1fr))[
-//   #shot("figs/scope_cla.png", [4-bit CLA on the Urbana])
-// ][
-//   #shot("figs/scope_simd.png", [SIMD adder: `SIMD_MODE` low vs high])
-// ]
+= Part III: Hardware validation
+
+== Test scenarios on the board
+
+#slide[
+  #tiny[
+    The carry-in comes from an on-chip square wave (`BTN1`), so the carry chain is exercised continuously and the
+    scope triggers on `trig` (Pmod `JA`). Probes: 10×, ground clip on a Pmod GND pin, 3.3 V logic.
+    #table(
+      columns: (auto, 1.2fr, auto, 1.6fr),
+      [\#], [Scenario (switches)], [Mode], [What the scope must show],
+      [1], [Part I worst case: $A = 1111$, $B = 0000$], [–], [$S_3..S_0$ = NOT `cin`, $C_"out"$ = `cin` (Pmod `JB`): the carry crosses all 4 bits],
+      [2], [Part II worst case: $A = "0xFF"$, $B = "0x00"$], [0], [$S_3$, $C_"out0"$, $S_7$, $C_"out1"$ all switch with `cin`: the carry crosses all 8 bits through `sel` and the muxes],
+      [3], [same], [1], [$S_3$, $C_"out0"$ switch; $S_7$ stays *high*, $C_"out1"$ stays *low*: the carry is blocked],
+      [4], [same, 1 MHz, 10 ns/div], [0], [`cin` edge to $S_7$ edge = *2 clock periods (20 ns)*: input and output registers, same as the RTL],
+      [5], [LED spot checks, carry-in 0: `0x0F + 0x01`, `0xFF + 0x01`, `0x88 + 0x88`], [0 and 1], [LEDs {`cout1`, `sum1`, `sum0`}: mode 0 gives `0x010`, `0x100`, `0x110`; mode 1 gives `0x000`, `0x0F0`, `0x100`],
+    )
+  ]
+]
+
+#let scope(path, cap) = figure(image(path, height: 6.3cm), caption: cap)
+
+== Board setup
+
+#slide(composer: (1fr, 1fr))[
+  #figure(image("figs/FPGA_board.jpeg", height: 8.2cm), caption: [Urbana running scenario 2])
+][
+  #tiny[
+    - Bitstream `top.bit` programmed through the PROG/UART USB port
+    - Probe leads on the Pmod headers (left edge); scope: Keysight EDUX1052A, 50 MHz, 1 GSa/s, 10:1 probes
+    - In the photo: mode 0 (`LED15` off), square-wave carry-in at 1 MHz (`LED14` on). With $A = "0xFF"$, $B = "0x00"$ every sum and carry output switches at 1 MHz, so `LED0`–`LED4` and `LED8`–`LED12` all appear lit
+    - In every capture: *yellow = CH1 = the output*, *green = CH2 = the carry-in* `cin` (`JA1_N`), 200 ns/div unless stated. CH2 was left at 20 V/div, so only its *edges* are meaningful, not its voltage levels
+  ]
+]
+
+== Oscilloscope results: Part I CLA and Part II mode 0
+
+#slide(composer: (1fr, 1fr))[
+  #scope("figs/image_1.jpeg", [Scenario 1, Part I CLA ($A = 1111$, $B = 0000$): $S_3$ (`JB3_N`, yellow) is the inverse of `cin` (green): the carry crosses all 4 bits])
+][
+  #scope("figs/image_2.jpeg", [Scenario 2, SIMD mode 0 ($A = "0xFF"$, $B = "0x00"$): $S_7$ (`JA4_P`, yellow) is the inverse of `cin`: the carry crosses all 8 bits])
+]
+
+== Oscilloscope results: Part II mode 1 and latency
+
+#slide(composer: (1fr, 1fr))[
+  #scope("figs/image_3.jpeg", [Scenario 3, SIMD mode 1, same inputs: $S_7$ stays high, the carry is blocked. The scope triggers on the flat CH1, so it free-runs and `cin` shows as a band])
+][
+  #scope("figs/image_4.jpeg", [Scenario 4, mode 0, zoomed: `cin` falls, $S_7$ rises 20.0 ns later (cursors, ΔX = +20.000 ns) = two 10 ns clock periods (input and output registers)])
+]
 
 // ================================================================ 6
 = Summary
@@ -1081,12 +1109,12 @@
   #table(
     columns: (1fr, auto),
     [Check], [Status],
-    [Exhaustive behavioural simulation (CLA and SIMD)], [done],
+    [Exhaustive behavioural simulation (CLA, carry-select SIMD, board wrapper)], [done],
     [Post-synthesis functional simulation], [done],
     [Resource check (flip-flops and logic as expected)], [done],
-    [Constraints: Urbana pins and 100 MHz clock], [done],
-    [Implementation and bitstream (`top.bit`)], [done],
-    [Hardware validation on the board with scope captures], [TODO],
+    [Constraints: Urbana pins, Pmod probes, 100 MHz clock], [done],
+    [Implementation and bitstream (`top.bit`), timing met with 5.4 ns slack], [done],
+    [Hardware validation on the board: LEDs and oscilloscope (4 scenarios)], [done],
   )
 ]
 
