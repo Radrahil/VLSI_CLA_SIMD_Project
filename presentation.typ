@@ -1128,7 +1128,7 @@
 ][
   #scope("figs/image_4.jpeg", [Scenario 4, mode 0, zoomed: `cin` falls, $S_7$ rises 20.0 ns later (cursors, ΔX = +20.000 ns) = two 10 ns clock periods (input and output registers)])
   #v(0.2em)
-  #tiny[The scope sees the *register latency*, not the adder's own delay: the adder sits between flip-flops, so its outputs only move on clock edges. Its logic delay is in the timing report: the slowest register-to-register path takes about 10 ns − 5.4 ns slack ≈ 4.6 ns.]
+  #tiny[The scope sees the *register latency*, not the adder's delay. Timing report: slowest adder path ($A[5]$ → `hi1` → $S_7$ mux) *3.83 ns*, 3 LUT levels. (The design's worst path, slack 5.4 ns, is the square-wave counter.)]
 ]
 
 // ================================================================ 6
