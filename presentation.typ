@@ -61,7 +61,8 @@
 )
 
 #set heading(numbering: (..n) => if n.pos().len() == 1 { numbering("1.", ..n) })
-#title-slide()
+#let repo-url = "https://github.com/Radrahil/VLSI_CLA_SIMD_Project"
+#title-slide(extra: text(size: 0.8em)[Code, layouts and results: #link(repo-url)[#raw(repo-url)]])
 
 == Outline
 
@@ -146,7 +147,6 @@
       [Hwang & Fisher @hwang1989], [32-bit CLA with two levels of partitioning (2-bit groups, then 8-bit groups), saving two logic stages on the worst path], [Same goal: fewer stages on the carry path, with stacks kept short],
       [Li & Huang @li2004], [16-bit two-level CLA from 4-bit blocks; reconfigurable by cutting the block carries], [The Part II SIMD split is a cut at the block carry],
       [Brent–Kung @brent1982, Han–Carlson @han1987], [Look-ahead as a parallel-prefix tree: $log_2 N$ levels, regular layout], [For 4 bits a tree saves nothing over two OAI levels; it matters at 16+ bits],
-      [Wang et al. @wang1997, Efstathiou et al. @efstathiou2013], [Multiple-output domino: one gate makes several carries; independent 4-bit carry chains combined into 8-bit modules], [Dynamic logic was not used: static CMOS is robust and needs no precharge clock],
       [Nagendra et al. @nagendra1996, Zlatanovici et al. @zlatanovici2009], [Area, delay and energy of adder families; CLA tree structure chosen in the energy–delay space], [Basis for comparing the Part II designs by EDP, not delay alone],
     )
   ]
@@ -1154,8 +1154,12 @@
 #slide[
   #set text(size: 0.42em)
   #columns(2, gutter: 14pt)[
-    #bibliography("references.bib", title: none, style: "ieee", full: true)
+    #bibliography("references.bib", title: none, style: "ieee", full: false)
   ]
 ]
 
-#focus-slide[Questions?]
+#focus-slide[
+  Questions?
+  #v(0.6em)
+  #text(size: 0.45em)[#link(repo-url)[#raw(repo-url)]]
+]
