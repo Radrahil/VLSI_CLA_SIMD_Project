@@ -353,7 +353,7 @@
   #grid(columns: (1fr, 1fr, 1fr), column-gutter: 4pt,
     stk("inv", [inverter], h: 7.8cm), stk("nand2", [NAND2: series nMOS, parallel pMOS], h: 7.8cm),
     stk("nor2", [NOR2: parallel nMOS, series pMOS], h: 7.8cm))
-  #tiny[Top of each figure: the pull-down and pull-up networks as graphs (nets = nodes, transistors = edges labelled `order: gate`). An *Euler path* visits every edge once, so the whole network is one unbroken diffusion strip; using the *same gate order* on both sides makes each gate one straight poly line. Bottom: the stick diagram in exactly that order (drawn from the same descriptions as the layouts).]
+  #tiny[Top of each figure: the pull-up and pull-down networks as graphs (dots = nets, rail at the top or bottom; edges = transistors, labelled by their gate; small number and arrow = order along the strip). An *Euler path* visits every edge once, so the whole network is one unbroken diffusion strip; using the *same gate order* on both sides makes each gate one straight poly line. Bottom: the stick diagram in exactly that order (drawn from the same descriptions as the layouts).]
 ]
 
 == Euler paths and stick diagrams: the carry gates (Q2, Q5)
